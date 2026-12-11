@@ -13,6 +13,8 @@ test('home uses the original banners and the face-mask promotion in one slidesho
   const portrait=slides[0].querySelector('picture source');
   assert.equal(portrait.media,'(max-width: 719px)');
   assert.match(portrait.srcset,/safety-team-mobile-941.webp 941w/);
+  assert.equal(doc.querySelectorAll('.campaign-slide picture source[media="(max-width: 719px)"]').length,6);
+  for(let i=1;i<slides.length;i++)assert.match(slides[i].querySelector('picture source').srcset,new RegExp(`campaign-mobile-${i}-941.webp 941w`));
   assert.match(slides[0].querySelector('img').getAttribute('src'),/safety-team-hero/);
   assert.equal(slides[0].querySelector('img').getAttribute('fetchpriority'),'high');
   assert.equal(doc.querySelector('#mask-feature'),null);
