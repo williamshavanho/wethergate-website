@@ -30,3 +30,5 @@ No DNS changes or modifications to the existing WordPress store were made. This 
 
 ## Complete mobile hero artwork — 11 December 2026
 On screens up to 719px, campaign artwork now sits in a shared landscape image area above its caption. Every picture uses contain sizing, so the full composition is visible without stretching or side cropping. Captions and actions flow naturally beneath the image, with slide controls last. Desktop presentation and five-second automatic rotation are unchanged. Verified the complete first image and caption in Chrome's 390px responsive preview; build and generated-page checks pass.
+
+Mobile hero correction: the user clarified that the image should fill the entire hero behind the text, matching desktop. Restored proportional cover sizing and centered overlaid captions for every mobile slide. The shared height adapts to the phone viewport (590–760px). This supersedes the previous separate picture-and-caption layout. Filling a portrait area with landscape artwork proportionally crops its sides rather than stretching it.
