@@ -27,3 +27,6 @@ Reviewed the deployed Cloudflare storefront and the local corrected build. Kept 
 Catalogue prices and stock remain the dated source snapshot. Some original product photographs have limited native resolution; they have not been artificially upscaled or replaced with invented product details. Checkout prepares a WhatsApp enquiry; it does not collect payment or confirm an order. My Wethergate is a browser-local workspace, without authenticated accounts or server order history. The generated opening photograph is illustrative campaign imagery.
 
 No DNS changes or modifications to the existing WordPress store were made. This review does not establish device-specific Safari/iOS behavior or a full accessibility certification.
+
+## Complete mobile hero artwork — 11 December 2026
+On screens up to 719px, campaign artwork now sits in a shared landscape image area above its caption. Every picture uses contain sizing, so the full composition is visible without stretching or side cropping. Captions and actions flow naturally beneath the image, with slide controls last. Desktop presentation and five-second automatic rotation are unchanged. Verified the complete first image and caption in Chrome's 390px responsive preview; build and generated-page checks pass.

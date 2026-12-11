@@ -7,6 +7,7 @@ import './cards.css';
 import './commerce.css';
 import './quality.css';
 import './depth.css';
+import './mobile-hero.css';
 import { readCart, cartSummary } from './cart.js';
 import { initProductRails } from './product-rails.js';
 import catalogue from './data/products.json';
