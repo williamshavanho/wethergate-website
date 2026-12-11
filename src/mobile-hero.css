@@ -1,11 +1,13 @@
 ﻿/* Mobile uses the same full-bleed image and overlaid caption as desktop. */
+.campaign-image-link picture{display:block;width:100%;height:100%}
 @media(max-width:719px){
-  .campaign-carousel{--hero-height:clamp(590px,78svh,760px)}
+  .campaign-carousel{--hero-height:calc(100vw * 1672 / 941)}
   .campaign-viewport,.campaign-intro{height:var(--hero-height)}
   .campaign-slide .campaign-image-link img,
   .campaign-slide[data-theme=mask] .campaign-image-link img,
   .campaign-slide[data-theme=original] .campaign-image-link img{width:100%;height:100%;object-fit:cover;object-position:center}
   .campaign-slide[data-theme=original] .campaign-image-link img{opacity:.72}
+  .campaign-intro[data-theme=original]{justify-content:flex-end;padding-bottom:32px;background:linear-gradient(180deg,transparent 30%,#07162238 60%,#07162277)}
   .campaign-intro{position:absolute;inset:0 0 auto;aspect-ratio:auto;min-height:0;max-height:none;padding:35px 43px;align-items:center;justify-content:center;gap:24px}
   .campaign-copy h2{font-size:clamp(30px,8.5vw,40px);line-height:1.12;max-width:100%}
   .campaign-copy p{font-size:15px;line-height:1.7;margin-top:18px}
@@ -13,4 +15,9 @@
   .campaign-actions .button{min-height:46px;padding:13px 19px;font-size:12px}
   .campaign-arrow{width:36px;height:36px;top:50%}
   .campaign-prev{left:7px}.campaign-next{right:7px}
+}
+@media(max-width:359px){
+  .campaign-intro[data-theme=original]{padding:24px 35px 26px;gap:18px}
+  .campaign-intro[data-theme=original] .campaign-copy h2{font-size:28px}
+  .campaign-intro[data-theme=original] .campaign-copy p{font-size:14px;line-height:1.55;margin-top:12px}
 }

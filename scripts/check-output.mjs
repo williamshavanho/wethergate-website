@@ -30,6 +30,7 @@ for(const file of paths){
   for(const element of window.document.querySelectorAll('a[href]'))assert.ok(!/^https?:\/\/(?:www\.)?wethergate\.co\.zw(?:\/|$)/i.test(element.getAttribute('href')),`Old-site navigation in ${file}: ${element.getAttribute('href')}`);
   for(const element of window.document.querySelectorAll('a[href^="/"]')){const href=element.getAttribute('href').split(/[?#]/)[0];if(!href)continue;await fs.access(path.join('dist',href,'index.html'));links++;}
   for(const element of window.document.querySelectorAll('img[src^="/"]')){assert.ok(element.hasAttribute('alt'));await fs.access(path.join('dist',element.getAttribute('src')));images++;}
+  for(const element of window.document.querySelectorAll('img[srcset],source[srcset]'))for(const candidate of element.getAttribute('srcset').split(',')){const src=candidate.trim().split(/\s+/)[0];if(src.startsWith('/'))await fs.access(path.join('dist',src));}
   for(const element of window.document.querySelectorAll('a[target="_blank"]'))assert.ok(element.rel.includes('noopener'));
   await window.happyDOM.close();
 }

@@ -10,6 +10,9 @@ test('home uses the original banners and the face-mask promotion in one slidesho
   assert.equal(doc.querySelector('.studio-stage'),null);
   assert.equal(slides[0].dataset.theme,'original');
   assert.equal(slides[0].hidden,false);
+  const portrait=slides[0].querySelector('picture source');
+  assert.equal(portrait.media,'(max-width: 719px)');
+  assert.match(portrait.srcset,/safety-team-mobile-941.webp 941w/);
   assert.match(slides[0].querySelector('img').getAttribute('src'),/safety-team-hero/);
   assert.equal(slides[0].querySelector('img').getAttribute('fetchpriority'),'high');
   assert.equal(doc.querySelector('#mask-feature'),null);
