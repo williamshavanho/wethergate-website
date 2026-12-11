@@ -14,6 +14,7 @@
   "devDependencies": {
     "happy-dom": "^21.0.4",
     "sharp": "^0.35.6",
-    "vite": "^6.4.1"
+    "vite": "^6.4.1",
+    "wrangler": "4.173.1"
   }
 }
