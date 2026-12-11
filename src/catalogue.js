@@ -10,5 +10,5 @@ export function priceLabel(product) {
   return product.price === null ? 'Enquire for price' : new Intl.NumberFormat('en-US', { style: 'currency', currency: product.currency }).format(product.price);
 }
 export function readSaved(storage, key) {
-  try { const result = JSON.parse(storage.getItem(key) || '[]'); return Array.isArray(result) ? result.filter(Number.isInteger) : []; } catch { return []; }
+  try { const result = JSON.parse(storage.getItem(key) || '[]'); return Array.isArray(result) ? [...new Set(result.filter(Number.isInteger))] : []; } catch { return []; }
 }

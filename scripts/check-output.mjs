@@ -15,6 +15,18 @@ for(const file of paths){
   assert.equal(window.document.querySelectorAll('main h1').length,1,`Single main heading: ${file}`);
   assert.ok(window.document.title.endsWith('| Wethergate'));
   assert.ok(window.document.querySelector('meta[name=description]').content);
+  const ids=[...window.document.querySelectorAll('[id]')].map(element=>element.id);
+  assert.equal(new Set(ids).size,ids.length,`Duplicate IDs in ${file}`);
+  for(const control of window.document.querySelectorAll('button,a[href]'))assert.ok(control.getAttribute('aria-label') || control.textContent.trim() || control.querySelector('img[alt]')?.getAttribute('alt'),`Unnamed control in ${file}: ${control.outerHTML}`);
+  assert.equal(window.document.querySelectorAll('a a,a button,button a').length,0,`Nested interactive controls in ${file}`);
+  assert.equal(window.document.querySelectorAll('meta[name=robots]').length,1,`Robots metadata in ${file}`);
+  for(const property of ['og:image','twitter:image']){
+    const meta=window.document.querySelector(`meta[property="${property}"],meta[name="${property}"]`);
+    assert.ok(meta?.content,`Sharing image missing in ${file}`);
+    const imagePath=new URL(meta.content).pathname;
+    await fs.access(path.join('dist',imagePath));
+  }
+
   for(const element of window.document.querySelectorAll('a[href]'))assert.ok(!/^https?:\/\/(?:www\.)?wethergate\.co\.zw(?:\/|$)/i.test(element.getAttribute('href')),`Old-site navigation in ${file}: ${element.getAttribute('href')}`);
   for(const element of window.document.querySelectorAll('a[href^="/"]')){const href=element.getAttribute('href').split(/[?#]/)[0];if(!href)continue;await fs.access(path.join('dist',href,'index.html'));links++;}
   for(const element of window.document.querySelectorAll('img[src^="/"]')){assert.ok(element.hasAttribute('alt'));await fs.access(path.join('dist',element.getAttribute('src')));images++;}

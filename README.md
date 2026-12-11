@@ -1,8 +1,8 @@
 # Wethergate premium storefront
 
-Local redesign using the official Wethergate logo, 82 genuine products, original photography and 11 verified categories. Built on `redesign/premium-storefront`. Nothing has been published or pushed.
+Local redesign using the official Wethergate logo, 82 genuine products, original photography and 11 verified categories. Maintained on `redesign/premium-storefront` and hosted at https://wethergate-website.shavsdesign.workers.dev/.
 
-The homepage follows the supplied screen recording: four complete original Wethergate banners rotate across the full page width, with pause/play, manual controls and larger previews. Full-resolution sources are retained; product photographs are displayed without circular clipping or decorative picture frames.
+The homepage combines an illustrative workshop opening photograph, four original Wethergate campaigns and the original face-mask artwork in a six-slide, full-width carousel with five-second rotation, pause/play, manual controls and larger previews. Full-resolution sources are retained; product photographs are displayed without circular clipping or decorative picture frames.
 
 ## Run locally
 
@@ -29,6 +29,12 @@ npm run check
 ```
 
 `npm run assets` regenerates optimized images and product data from the preserved public snapshots in `research/`. These contain public catalogue data, not customer or order records. Font licences are in `public/fonts/`.
+
+## Cloudflare hosting
+
+See [Cloudflare setup](docs/CLOUDFLARE.md). The build uses the current Cloudflare domain for canonical links, social sharing and sitemap entries. Set `SITE_URL` during a build when moving to a verified custom domain.
+
+After deployment, `node scripts/check-live.mjs https://wethergate-website.shavsdesign.workers.dev` checks all generated pages, referenced assets, security headers, canonical links and missing-page responses.
 
 ## Scope and integration status
 

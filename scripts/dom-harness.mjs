@@ -12,10 +12,14 @@ const railsSource = (await fs.readFile('src/product-rails.js','utf8')).replace(/
 const cartSource = (await fs.readFile('src/cart.js','utf8')).replace(/export /g,'');
 
 export async function createPage(path = '/', html, seed = {}, options = {}) {
-  const window = new Window({url:`http://localhost:5173${path}`,settings:{disableCSSFileLoading:true,disableJavaScriptFileLoading:true,disableComputedStyleRendering:true}});
+  const window = new Window({url:`${options.origin || 'http://localhost:5173'}${path}`,settings:{disableCSSFileLoading:true,disableJavaScriptFileLoading:true,disableComputedStyleRendering:true}});
   window.document.write(html || await fs.readFile('index.html','utf8'));
   window.scrollTo = () => {};
   window.open = (...args) => { window.lastOpened = args; return null; };
+  if(options.intervals){
+    window.setInterval=(callback,delay)=>{const timer={callback,delay,active:true};options.intervals.push(timer);return timer;};
+    window.clearInterval=timer=>{if(timer)timer.active=false;};
+  }
   window.matchMedia = query => ({matches:!!options.reducedMotion && query==='(prefers-reduced-motion: reduce)',addListener(){},removeListener(){}});
   for(const [key,value] of Object.entries(seed))window.localStorage.setItem(key,JSON.stringify(value));
   window.eval(`const catalogue = ${JSON.stringify(catalogue)};\nconst banners = ${JSON.stringify(banners)};\n${catalogueSource}\n${carouselSource}\n${railsSource}\n${cartSource}\n${mainSource}`);

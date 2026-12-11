@@ -26,7 +26,9 @@ export function initBannerCarousel(root) {
     pause.setAttribute('aria-label', automatic ? 'Pause banner rotation' : 'Start banner rotation');
     pause.querySelector('[data-pause-label]').textContent = automatic ? 'Pause' : 'Play';
     root.dataset.playing = String(automatic);
-    if (automatic && !root.ownerDocument.hidden) timer = view.setInterval(()=>show(index+1,false),5000);
+    if (automatic && !root.ownerDocument.hidden) timer = view.setInterval(()=>{
+      if(!root.ownerDocument.querySelector('dialog[open]'))show(index+1,false);
+    },5000);
   }
   function show(next, manual = true) {
     index = (next + slides.length) % slides.length;

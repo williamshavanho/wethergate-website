@@ -5,6 +5,7 @@ import './product-rails.css';
 import './buttons.css';
 import './cards.css';
 import './commerce.css';
+import './quality.css';
 import { readCart, cartSummary } from './cart.js';
 import { initProductRails } from './product-rails.js';
 import catalogue from './data/products.json';
@@ -14,7 +15,7 @@ import { filterProducts, priceLabel, readSaved } from './catalogue.js';
 
 const { products, capturedAt } = catalogue;
 if(location.pathname!=='/'&&!location.pathname.endsWith('/')) history.replaceState({},'',`${location.pathname}/${location.search}${location.hash}`);
-const OFFICIAL = 'https://www.wethergate.co.zw';
+const SITE_URL = location.origin;
 const $ = (selector, root = document) => root.querySelector(selector);
 const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const paths = {
@@ -120,7 +121,7 @@ function shop() {
 }
 function productContent(p, quick = false) {
   const gallery = `<div class="product-gallery"><button class="gallery-main" data-zoom="${p.id}" aria-label="Enlarge photograph of ${escape(p.name)}">${image(p,false,true)}<span>${icon('zoom')} View larger</span></button>${p.images.length>1?`<div class="gallery-thumbnails">${p.images.map((im,i)=>`<button data-gallery="${p.id}" data-index="${i}" aria-label="View photograph ${i+1}"><img src="${im.small}" alt="" width="80" height="80" /></button>`).join('')}</div>`:''}</div>`;
-  return `${gallery}<div class="product-detail"><span class="eyebrow">${escape(p.categories[0]?.name||'WETHERGATE')}</span><h1>${escape(p.name)}</h1><div class="detail-price">${priceLabel(p)}${p.price!==null?'<small>USD</small>':''}</div><p class="stock-status"><span class="little-dot"></span> ${p.inStock?'Listed as in stock':'Availability on enquiry'} <span>· catalogue snapshot</span></p><p class="detail-description">${escape(p.description || 'Contact Wethergate for product specifications, sizing and current availability.')}</p>${p.attributes.length?`<dl class="specifications">${p.attributes.map(a=>`<div><dt>${escape(a.name)}</dt><dd>${escape(a.terms.join(', '))}</dd></div>`).join('')}</dl>`:''}<a class="button" href="${whatsapp(`Hello Wethergate, I’m interested in ${p.name}. Please confirm the price, specifications and availability. ${location.origin}${productUrl(p)}`)}" target="_blank" rel="noopener noreferrer">Enquire on WhatsApp ${icon('chat')}</a><button class="button button-outline" data-add-cart="${p.id}">Add to cart ${icon('bag')}</button><a class="text-link" data-link href="/cart-2/">View cart ${icon('arrow')}</a><p class="handoff-note">Build your order here, then send it to our team to confirm pricing, availability and fulfilment.</p><div class="detail-secondary"><button data-save="${p.id}" class="text-link" aria-pressed="${saved.includes(p.id)}">${icon('heart')} ${saved.includes(p.id)?'Saved to shortlist':'Save to shortlist'}</button><button data-compare="${p.id}" class="text-link" aria-pressed="${comparison.includes(p.id)}">${icon('compare')} ${comparison.includes(p.id)?'In comparison':'Compare product'}</button></div>${quick?`<a data-link href="${productUrl(p)}" class="text-link">View full product details ${icon('arrow')}</a>`:`<details class="product-info" open><summary>Product information ${icon('chevron')}</summary><p>${escape(p.description||'Detailed specifications have not been supplied in the catalogue. Please ask our team before purchase.')}</p></details><details class="product-info"><summary>Ordering & collection ${icon('chevron')}</summary><p>Contact our Harare team to confirm collection, delivery options and payment arrangements. No delivery or payment terms are assumed in this preview.</p><a data-link href="/contact-us-2/" class="text-link">Contact Wethergate ${icon('arrow')}</a></details><a data-link href="/contact-us-2/?product=${encodeURIComponent(p.name)}" class="review-link">Ask our team about this product ${icon('arrow')}</a>`}<p class="catalogue-note">Source: Wethergate catalogue · ${capturedAt}</p></div>`;
+  return `${gallery}<div class="product-detail"><span class="eyebrow">${escape(p.categories[0]?.name||'WETHERGATE')}</span><${quick?'h2':'h1'}>${escape(p.name)}</${quick?'h2':'h1'}><div class="detail-price">${priceLabel(p)}${p.price!==null?'<small>USD</small>':''}</div><p class="stock-status"><span class="little-dot"></span> ${p.inStock?'Listed as in stock':'Availability on enquiry'} <span>· catalogue snapshot</span></p><p class="detail-description">${escape(p.description || 'Contact Wethergate for product specifications, sizing and current availability.')}</p>${p.attributes.length?`<dl class="specifications">${p.attributes.map(a=>`<div><dt>${escape(a.name)}</dt><dd>${escape(a.terms.join(', '))}</dd></div>`).join('')}</dl>`:''}<a class="button" href="${whatsapp(`Hello Wethergate, I’m interested in ${p.name}. Please confirm the price, specifications and availability. ${location.origin}${productUrl(p)}`)}" target="_blank" rel="noopener noreferrer">Enquire on WhatsApp ${icon('chat')}</a><button class="button button-outline" data-add-cart="${p.id}">Add to cart ${icon('bag')}</button><a class="text-link" data-link href="/cart-2/">View cart ${icon('arrow')}</a><p class="handoff-note">Build your order here, then send it to our team to confirm pricing, availability and fulfilment.</p><div class="detail-secondary"><button data-save="${p.id}" class="text-link" aria-pressed="${saved.includes(p.id)}">${icon('heart')} ${saved.includes(p.id)?'Saved to shortlist':'Save to shortlist'}</button><button data-compare="${p.id}" class="text-link" aria-pressed="${comparison.includes(p.id)}">${icon('compare')} ${comparison.includes(p.id)?'In comparison':'Compare product'}</button></div>${quick?`<a data-link href="${productUrl(p)}" class="text-link">View full product details ${icon('arrow')}</a>`:`<details class="product-info" open><summary>Product information ${icon('chevron')}</summary><p>${escape(p.description||'Detailed specifications have not been supplied in the catalogue. Please ask our team before purchase.')}</p></details><details class="product-info"><summary>Ordering & collection ${icon('chevron')}</summary><p>Contact our Harare team to confirm collection, delivery options and payment arrangements. No delivery or payment terms are assumed in this preview.</p><a data-link href="/contact-us-2/" class="text-link">Contact Wethergate ${icon('arrow')}</a></details><a data-link href="/contact-us-2/?product=${encodeURIComponent(p.name)}" class="review-link">Ask our team about this product ${icon('arrow')}</a>`}<p class="catalogue-note">Source: Wethergate catalogue · ${capturedAt}</p></div>`;
 }
 function productPage(p) {
   const related = products.filter(item=>item.id!==p.id&&item.categories.some(c=>p.categories.some(pc=>pc.slug===c.slug))).slice(0,4);
@@ -209,9 +210,17 @@ function render({ scroll = false } = {}) {
   $('meta[name="description"]').content = route.description || 'Wethergate Safety Products in Harare, Zimbabwe.';
   $('meta[property="og:title"]').content = document.title;
   $('meta[property="og:description"]').content = $('meta[name="description"]').content;
-  $('link[rel="canonical"]').href = `${OFFICIAL}${location.pathname}`;
+  $('link[rel="canonical"]').href = `${SITE_URL}${location.pathname}`;
+  $('meta[property="og:image"]').content = `${SITE_URL}/images/social-preview.jpg`;
+  $('meta[property="og:url"]').content = `${SITE_URL}${location.pathname}`;
+  $('meta[name="twitter:title"]').content = document.title;
+  $('meta[name="twitter:description"]').content = $('meta[name="description"]').content;
+  $('meta[name="twitter:image"]').content = `${SITE_URL}/images/social-preview.jpg`;
+  let robots=$('meta[name="robots"]');
+  if(!robots){robots=document.createElement('meta');robots.name='robots';document.head.append(robots);}
+  robots.content=['/cart-2/','/cart/','/checkout/','/my-account-2/','/my-account/','/wishlist-3/','/compare/'].includes(location.pathname)||route.title==='Page not found'?'noindex,follow':'index,follow';
   $('#app').innerHTML = `${header()}<main id="main" tabindex="-1">${route.html}</main>${footer()}<div id="compare-tray"></div><dialog id="quick-dialog" aria-label="Product quick view"><button class="icon-button close-dialog" aria-label="Close product preview">${icon('close')}</button><div class="quick-content"></div></dialog>`;
-  const structured = {'@context':'https://schema.org','@type':'Organization',name:'Wethergate Safety Products',url:OFFICIAL,telephone:'+263719908515',email:'sales@wethergate.co.zw',address:{'@type':'PostalAddress',streetAddress:'Shop No. 10, Gelfand House, Corner First / Speke',addressLocality:'Harare',addressCountry:'ZW'}};
+  const structured = {'@context':'https://schema.org','@type':'Organization',name:'Wethergate Safety Products',url:SITE_URL,telephone:'+263719908515',email:'sales@wethergate.co.zw',address:{'@type':'PostalAddress',streetAddress:'Shop No. 10, Gelfand House, Corner First / Speke',addressLocality:'Harare',addressCountry:'ZW'}};
   let schema = $('#organization-data');
   if (!schema) { schema=document.createElement('script');schema.id='organization-data';schema.type='application/ld+json';document.head.append(schema); }
   schema.textContent=JSON.stringify(structured);
@@ -247,7 +256,7 @@ function updateSelectionButtons() {
 }
 document.addEventListener('click', event=>{
   const add=event.target.closest('[data-add-cart]');
-  if(add){const id=Number(add.dataset.addCart);if(!productById(id))return;const row=cart.find(r=>r.id===id);if(row)row.quantity=Math.min(99,row.quantity+1);else cart.push({id,quantity:1});saveCart();showToast('Added to your cart.');announce('Product added to cart.');return;}
+  if(add){const id=Number(add.dataset.addCart);if(!productById(id))return;const row=cart.find(r=>r.id===id);if(row?.quantity===99){showToast('This product already has the maximum quantity of 99.');return;}if(row)row.quantity+=1;else cart.push({id,quantity:1});saveCart();showToast('Added to your cart.');announce('Product added to cart.');return;}
   const remove=event.target.closest('[data-remove-cart]');
   if(remove){cart=cart.filter(row=>row.id!==Number(remove.dataset.removeCart));saveCart();render();announce('Product removed from cart.');return;}
   if(event.target.closest('[data-clear-cart]')){cart=[];saveCart();render();announce('Cart cleared.');return;}
@@ -284,6 +293,8 @@ document.addEventListener('click', event=>{
   if(action==='clear-compare'){comparison=[];persist();updateSelectionButtons();announce('Comparison cleared.');}
 });
 function showToast(message){document.querySelector('.toast')?.remove();const el=document.createElement('div');el.className='toast';el.setAttribute('role','status');el.textContent=message;document.body.append(el);setTimeout(()=>el.remove(),5000);}
+document.addEventListener('input',event=>{if(['min-price','max-price'].includes(event.target.id)) $('#max-price').setCustomValidity('');});
+
 document.addEventListener('submit',event=>{
   if(event.target.id==='checkout-form'){
     event.preventDefault();if(!event.target.reportValidity()||!cart.length)return;
@@ -293,7 +304,7 @@ document.addEventListener('submit',event=>{
     window.open(whatsapp(message),'_blank','noopener,noreferrer');announce('WhatsApp opened with your order enquiry. Review and send the message there.');return;
   }
   if(event.target.matches('[data-search]')){event.preventDefault();const query=new FormData(event.target).get('q').trim();const params=new URLSearchParams();if(query)params.set('q',query);navigate(`/shop/${params.size?'?'+params:''}`);}
-  if(event.target.id==='filters-form'){event.preventDefault();const data=new FormData(event.target);const old=filtersFromUrl();const params=new URLSearchParams();if(old.query)params.set('q',old.query);if(old.sort!=='featured')params.set('sort',old.sort);if(data.get('minPrice')!=='')params.set('minPrice',data.get('minPrice'));if(data.get('maxPrice')!=='')params.set('maxPrice',data.get('maxPrice'));if(data.has('sale'))params.set('sale','true');const category=data.get('category');const savedPage=location.pathname==='/wishlist-3/';if(savedPage&&category)params.set('category',category);navigate(`${savedPage?'/wishlist-3/':category?categoryUrl(category):'/shop/'}${params.size?'?'+params:''}`,{scroll:false});announce('Product filters updated.');}
+  if(event.target.id==='filters-form'){event.preventDefault();const min=$('#min-price'),max=$('#max-price');max.setCustomValidity('');if(min.value!==''&&max.value!==''&&Number(min.value)>Number(max.value)){max.setCustomValidity('Maximum price must be at least the minimum price.');max.reportValidity();max.focus();return;}if([min,max].some(field=>field.value!==''&&(!Number.isFinite(Number(field.value))||Number(field.value)<0)))return;const data=new FormData(event.target);const old=filtersFromUrl();const params=new URLSearchParams();if(old.query)params.set('q',old.query);if(old.sort!=='featured')params.set('sort',old.sort);if(data.get('minPrice')!=='')params.set('minPrice',data.get('minPrice'));if(data.get('maxPrice')!=='')params.set('maxPrice',data.get('maxPrice'));if(data.has('sale'))params.set('sale','true');const category=data.get('category');const savedPage=location.pathname==='/wishlist-3/';if(savedPage&&category)params.set('category',category);navigate(`${savedPage?'/wishlist-3/':category?categoryUrl(category):'/shop/'}${params.size?'?'+params:''}`,{scroll:false});announce('Product filters updated.');}
   if(event.target.id==='enquiry-form'){event.preventDefault();if(!event.target.reportValidity())return;const data=new FormData(event.target);const message=`Hello Wethergate,\n\n${data.get('subject')}\nName: ${data.get('name').trim()}${data.get('email')?'\nEmail: '+data.get('email').trim():''}\n\n${data.get('message').trim()}`;window.open(whatsapp(message),'_blank','noopener,noreferrer');announce('WhatsApp opened with your enquiry. Review and send it there.');}
 });
 document.addEventListener('change',event=>{if(event.target.matches('[data-cart-quantity]')){const row=cart.find(r=>r.id===Number(event.target.dataset.cartQuantity));const q=Number(event.target.value);if(!row||!Number.isInteger(q)||q<1||q>99){event.target.value=row?.quantity||1;announce('Choose a whole quantity from 1 to 99.');return;}row.quantity=q;saveCart();const id=event.target.id;render();document.getElementById(id)?.focus();return;}if(event.target.id==='sort'){const params=new URLSearchParams(location.search);params.set('sort',event.target.value);navigate(`${location.pathname}?${params}`,{scroll:false});}});
@@ -309,7 +320,7 @@ document.addEventListener('keydown',event=>{
 });
 document.addEventListener('click',event=>{document.querySelectorAll('dialog[open]').forEach(dialog=>{if(event.target===dialog){const rect=dialog.getBoundingClientRect();if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)dialog.close();}});document.querySelectorAll('.shop-menu[open]').forEach(d=>{if(!d.contains(event.target))d.open=false;});});
 window.addEventListener('popstate',()=>{page=1;render({scroll:true});});
-window.addEventListener('storage',()=>{cart=readCart(localStorage,products);saved=readSaved(localStorage,'wethergate-favourites');comparison=readSaved(localStorage,'wethergate-compare').slice(0,3);render();});
+window.addEventListener('storage',event=>{if(event.key && !['wethergate-cart','wethergate-favourites','wethergate-compare'].includes(event.key))return;cart=readCart(localStorage,products);saved=readSaved(localStorage,'wethergate-favourites').filter(id=>productById(id));comparison=readSaved(localStorage,'wethergate-compare').filter(id=>productById(id)).slice(0,3);render();});
 if(matchMedia('(pointer: fine) and (prefers-reduced-motion: no-preference)').matches){
   let tiltFrame = 0;
   document.addEventListener('pointermove', event=>{
