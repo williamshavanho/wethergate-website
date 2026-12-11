@@ -1,0 +1,56 @@
+[
+  {
+    "id": 0,
+    "title": "Protection for every working day.",
+    "description": "Safety footwear, protective workwear and everyday essentials. Find your fit with Wethergate.",
+    "alt": "Original Wethergate product photographs: safety boots, reflective workwear and helmets.",
+    "theme": "original",
+    "href": "/shop/",
+    "action": "Explore safety products"
+  },
+  {
+    "id": 1,
+    "title": "Protective gear that puts you first.",
+    "description": "Explore Wethergate protective clothing, safety footwear and personal protective equipment.",
+    "alt": "Original Wethergate banner: Protective Gear that Puts You First, with a worker in a yellow hard hat and reflective vest against black and brand-blue artwork.",
+    "theme": "dark",
+    "href": "/shop/",
+    "action": "Explore safety products"
+  },
+  {
+    "id": 2,
+    "title": "Protective perfection.",
+    "description": "Find protection for your working day, from head and hand protection to workwear and footwear.",
+    "alt": "Original blue Wethergate Protective Perfection banner with safety-equipment symbols and the official Wethergate logo.",
+    "theme": "blue",
+    "href": "/shop/",
+    "action": "Browse the range"
+  },
+  {
+    "id": 3,
+    "title": "Branding & embroidery specialists.",
+    "description": "Speak with Wethergate about the branding and embroidery services featured on the original website.",
+    "alt": "Original Wethergate Branding Embroidery Specialists banner showing the official logo and an embroidery machine on a white background.",
+    "theme": "light",
+    "href": "/contact-us-2/",
+    "action": "Enquire about branding"
+  },
+  {
+    "id": 4,
+    "title": "Secure in style.",
+    "description": "Discover protective clothing and safety footwear. Confirm current specifications and availability with our team.",
+    "alt": "Original Wethergate Secure in Style banner with a yellow work vest, safety boots and a hard hat, shown as one complete composition.",
+    "theme": "light",
+    "href": "/product-category/protective-clothing/",
+    "action": "Discover workwear"
+  },
+  {
+    "id": 5,
+    "title": "Disposable Face Masks",
+    "description": "3-ply ear-loop disposable face masks. Confirm current pricing and availability with our team.",
+    "alt": "Original Wethergate face-mask campaign artwork.",
+    "theme": "mask",
+    "href": "/product/3-ply-ear-loop-disposable-blue-face-mask/",
+    "action": "Shop face masks"
+  }
+]

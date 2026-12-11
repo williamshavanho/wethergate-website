@@ -1,0 +1,26 @@
+﻿[
+    {
+        "Source":  "https://www.wethergate.co.zw/wp-content/uploads/2024/09/wgts1.jpg",
+        "File":  "wgts1-original.jpg",
+        "Status":  "downloaded",
+        "Bytes":  313626
+    },
+    {
+        "Source":  "https://www.wethergate.co.zw/wp-content/uploads/2024/09/wgts2.jpg",
+        "File":  "wgts2-original.jpg",
+        "Status":  "downloaded",
+        "Bytes":  378561
+    },
+    {
+        "Source":  "https://www.wethergate.co.zw/wp-content/uploads/2024/09/wgts3.jpg",
+        "File":  "wgts3-original.jpg",
+        "Status":  "downloaded",
+        "Bytes":  252224
+    },
+    {
+        "Source":  "https://www.wethergate.co.zw/wp-content/uploads/2024/09/wgts4.jpg",
+        "File":  "wgts4-original.jpg",
+        "Status":  "downloaded",
+        "Bytes":  418141
+    }
+]

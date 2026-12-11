@@ -1,0 +1,19 @@
+{
+  "name": "wethergate-storefront",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --configLoader native --host 127.0.0.1",
+    "build": "node scripts/build.mjs",
+    "preview": "vite preview --configLoader native --host 127.0.0.1",
+    "assets": "node scripts/prepare-assets.mjs",
+    "test": "node --test",
+    "check": "node scripts/check-output.mjs"
+  },
+  "devDependencies": {
+    "happy-dom": "^21.0.4",
+    "sharp": "^0.35.6",
+    "vite": "^6.4.1"
+  }
+}

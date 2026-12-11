@@ -1,0 +1,16 @@
+.product-rail .section-heading h2{font-size:clamp(30px,3.5vw,50px)}
+.rail-controls{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.rail-controls .icon-button{background:var(--blue,#0071a5);color:white;border-radius:50%;box-shadow:0 4px 0 #004668,0 7px 16px #0071a522}
+.rail-controls [data-rail-prev] svg{transform:rotate(180deg)}
+.rail-pause{font:inherit;font-size:13px;padding:10px 14px;background:white;border:1px solid #cbd8df;border-radius:24px;cursor:pointer}
+.rail-track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;padding:8px 3px 24px;overscroll-behavior-x:contain}
+.rail-track .product-card{flex:0 0 calc((100% - 80px)/5);min-width:0;scroll-snap-align:start}
+.rail-track .product-photo{aspect-ratio:1/1.12}
+.rail-track .product-meta{padding:16px 10px}
+.rail-track .product-meta h3{font-size:15px;line-height:1.45}
+.rail-track .product-whatsapp{display:flex;margin:12px 8px 0;padding:12px 8px;font-size:12px;min-height:46px;background:linear-gradient(#29d569,#12ad4c);border:1px solid #14ad50;box-shadow:0 4px 0 #09883b,0 8px 18px #12ad4c22;color:white;gap:6px;text-align:center}
+.rail-track .product-whatsapp svg{flex-shrink:0;width:17px}
+.rail-status{text-align:center;font-size:12px;color:#65798a;margin:8px 0 0;font-variant-numeric:tabular-nums}
+@media(max-width:1100px){.rail-track .product-card{flex-basis:calc((100% - 40px)/3)}}
+@media(max-width:650px){.product-rail .section-heading{align-items:flex-start;gap:18px;flex-direction:column}.rail-track .product-card{flex-basis:calc((100% - 20px)/2)}.rail-track .product-whatsapp{font-size:11px}.rail-controls{align-self:flex-end}.rail-track .quick-view{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.rail-track{scroll-behavior:auto}}

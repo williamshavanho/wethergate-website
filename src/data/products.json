@@ -1,0 +1,2942 @@
+{
+  "capturedAt": "2026-12-11",
+  "source": "https://www.wethergate.co.zw/wp-json/wc/store/v1/products?per_page=100",
+  "products": [
+    {
+      "id": 28389,
+      "name": "Reflective shirt and trousers",
+      "slug": "reflective-shirt-and-trousers",
+      "permalink": "https://www.wethergate.co.zw/product/reflective-shirt-and-trousers/",
+      "description": "",
+      "price": 35,
+      "regularPrice": 35,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Clothing",
+          "slug": "protective-clothing"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-28390-1280.webp",
+          "small": "/images/product-28390-360.webp",
+          "smallWidth": 360,
+          "width": 1080,
+          "height": 1080,
+          "originalWidth": 1080,
+          "originalHeight": 1080,
+          "alt": "Reflective shirt and trousers",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/10/448997190_1030497579079490_752376747980734039_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28229,
+      "name": "3-flange Ear Plugs – Plastic",
+      "slug": "3-flange-ear-plugs-plastic",
+      "permalink": "https://www.wethergate.co.zw/product/3-flange-ear-plugs-plastic/",
+      "description": "3-FLANGE EAR PLUGS PLASTIC CORDED",
+      "price": null,
+      "regularPrice": 0,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": false,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Hearing Protection",
+          "slug": "hearing-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27740-1280.webp",
+          "small": "/images/product-27740-360.webp",
+          "smallWidth": 360,
+          "width": 768,
+          "height": 768,
+          "originalWidth": 768,
+          "originalHeight": 768,
+          "alt": "3-flange Ear Plugs – Plastic",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/446873034_1008715354591046_765463629464422241_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28224,
+      "name": "3-flange Ear Plugs",
+      "slug": "3-flange-ear-plugs",
+      "permalink": "https://www.wethergate.co.zw/product/3-flange-ear-plugs/",
+      "description": "3-flange Ear Plugs COTTON CORDED",
+      "price": 0.5,
+      "regularPrice": 0.5,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Hearing Protection",
+          "slug": "hearing-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27739-1280.webp",
+          "small": "/images/product-27739-360.webp",
+          "smallWidth": 360,
+          "width": 600,
+          "height": 600,
+          "originalWidth": 600,
+          "originalHeight": 600,
+          "alt": "3-flange Ear Plugs",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/447009795_1008715314591050_3782188167367652760_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28221,
+      "name": "Work suit polycotton – reflective",
+      "slug": "work-suit-polycotton-reflective-2",
+      "permalink": "https://www.wethergate.co.zw/product/work-suit-polycotton-reflective-2/",
+      "description": "Work suit polycotton – reflective",
+      "price": null,
+      "regularPrice": 0,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": false,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Clothing",
+          "slug": "protective-clothing"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27745-1280.webp",
+          "small": "/images/product-27745-360.webp",
+          "smallWidth": 360,
+          "width": 1000,
+          "height": 1000,
+          "originalWidth": 1000,
+          "originalHeight": 1000,
+          "alt": "Work suit polycotton – reflective",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441900211_1008822294580352_2740051424237012974_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28219,
+      "name": "Work suit polycotton – reflective",
+      "slug": "work-suit-polycotton-reflective",
+      "permalink": "https://www.wethergate.co.zw/product/work-suit-polycotton-reflective/",
+      "description": "Work suit polycotton – reflective",
+      "price": null,
+      "regularPrice": 0,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": false,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Clothing",
+          "slug": "protective-clothing"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27741-1280.webp",
+          "small": "/images/product-27741-360.webp",
+          "smallWidth": 360,
+          "width": 1000,
+          "height": 1000,
+          "originalWidth": 1000,
+          "originalHeight": 1000,
+          "alt": "Work suit polycotton – reflective",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441886946_1008822254580356_2715988211242769500_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28216,
+      "name": "Sabaton steel toe capped",
+      "slug": "sabaton-steel-toe-capped",
+      "permalink": "https://www.wethergate.co.zw/product/sabaton-steel-toe-capped/",
+      "description": "SAFETY BOOTS SABATON (SA) STEEL TOE CAPPED Sizes: 5-13",
+      "price": null,
+      "regularPrice": 0,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": false,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Footwear",
+          "slug": "protective-footwear"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-28077-1280.webp",
+          "small": "/images/product-28077-360.webp",
+          "smallWidth": 360,
+          "width": 685,
+          "height": 649,
+          "originalWidth": 685,
+          "originalHeight": 649,
+          "alt": "Sabaton steel toe capped",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/27.png"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28214,
+      "name": "Safety shoes sabaton (sa)",
+      "slug": "safety-shoes-sabaton-sa",
+      "permalink": "https://www.wethergate.co.zw/product/safety-shoes-sabaton-sa/",
+      "description": "SAFETY SHOES SABATON (SA) STEEL TOE CAPPED Sizes: 5-13",
+      "price": null,
+      "regularPrice": 0,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": false,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Footwear",
+          "slug": "protective-footwear"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-28076-1280.webp",
+          "small": "/images/product-28076-360.webp",
+          "smallWidth": 360,
+          "width": 361,
+          "height": 270,
+          "originalWidth": 361,
+          "originalHeight": 270,
+          "alt": "Safety shoes sabaton (sa)",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/26.png"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28050,
+      "name": "Anorak with school logo",
+      "slug": "anorak-with-school-logo",
+      "permalink": "https://www.wethergate.co.zw/product/anorak-with-school-logo/",
+      "description": "Anorak with school logo all colors custom made",
+      "price": 25,
+      "regularPrice": 25,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Clothing",
+          "slug": "protective-clothing"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-28051-1280.webp",
+          "small": "/images/product-28051-360.webp",
+          "smallWidth": 270,
+          "width": 600,
+          "height": 800,
+          "originalWidth": 600,
+          "originalHeight": 800,
+          "alt": "Anorak with school logo",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/PHOTO-2024-06-14-14-27-10.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28048,
+      "name": "Safety belt fullbody harness",
+      "slug": "safety-belt-fullbody-harness",
+      "permalink": "https://www.wethergate.co.zw/product/safety-belt-fullbody-harness/",
+      "description": "Safety belt fullbody harness",
+      "price": 45,
+      "regularPrice": 45,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Fall Protection",
+          "slug": "fall-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27710-1280.webp",
+          "small": "/images/product-27710-360.webp",
+          "smallWidth": 360,
+          "width": 756,
+          "height": 756,
+          "originalWidth": 756,
+          "originalHeight": 756,
+          "alt": "Safety belt fullbody harness",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/444151281_1006249321504316_2974201437843916619_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28046,
+      "name": "Kidney belt",
+      "slug": "kidney-belt",
+      "permalink": "https://www.wethergate.co.zw/product/kidney-belt/",
+      "description": "Kidney belt",
+      "price": 9,
+      "regularPrice": 9,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Clothing",
+          "slug": "protective-clothing"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27769-1280.webp",
+          "small": "/images/product-27769-360.webp",
+          "smallWidth": 360,
+          "width": 600,
+          "height": 600,
+          "originalWidth": 600,
+          "originalHeight": 600,
+          "alt": "Kidney belt",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/444166901_1006251751504073_211686595217138245_n-1.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28044,
+      "name": "Safety shoe zeus",
+      "slug": "safety-shoe-zeus",
+      "permalink": "https://www.wethergate.co.zw/product/safety-shoe-zeus/",
+      "description": "Safety shoe zeus",
+      "price": 60,
+      "regularPrice": 60,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Footwear",
+          "slug": "protective-footwear"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27767-1280.webp",
+          "small": "/images/product-27767-360.webp",
+          "smallWidth": 360,
+          "width": 600,
+          "height": 600,
+          "originalWidth": 600,
+          "originalHeight": 600,
+          "alt": "Safety shoe zeus",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/436349115_1006253234837258_8917733554397120402_n-1.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28042,
+      "name": "Safety shoe robust lamaitre",
+      "slug": "safety-shoe-robust-lamaitre",
+      "permalink": "https://www.wethergate.co.zw/product/safety-shoe-robust-lamaitre/",
+      "description": "Safety shoe robust lamaitre",
+      "price": 30,
+      "regularPrice": 30,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Footwear",
+          "slug": "protective-footwear"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27764-1280.webp",
+          "small": "/images/product-27764-360.webp",
+          "smallWidth": 360,
+          "width": 600,
+          "height": 600,
+          "originalWidth": 600,
+          "originalHeight": 600,
+          "alt": "Safety shoe robust lamaitre",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/445580296_1006260364836545_7692308648970390331_n-1.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28039,
+      "name": "Safety shoe pioneer",
+      "slug": "safety-shoe-pioneer",
+      "permalink": "https://www.wethergate.co.zw/product/safety-shoe-pioneer/",
+      "description": "Safety shoe pioneer",
+      "price": 25,
+      "regularPrice": 25,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Footwear",
+          "slug": "protective-footwear"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27762-1280.webp",
+          "small": "/images/product-27762-360.webp",
+          "smallWidth": 360,
+          "width": 889,
+          "height": 571,
+          "originalWidth": 889,
+          "originalHeight": 571,
+          "alt": "Safety shoe pioneer",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/443732745_1006482104814371_4793223768893265646_n-1.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28036,
+      "name": "Barrier tape",
+      "slug": "barrier-tape",
+      "permalink": "https://www.wethergate.co.zw/product/barrier-tape/",
+      "description": "Barrier tape",
+      "price": 10,
+      "regularPrice": 10,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Other",
+          "slug": "other"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27761-1280.webp",
+          "small": "/images/product-27761-360.webp",
+          "smallWidth": 225,
+          "width": 225,
+          "height": 225,
+          "originalWidth": 225,
+          "originalHeight": 225,
+          "alt": "Barrier tape",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/443818225_1006482574814324_7700904613874990789_n-1.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28034,
+      "name": "Shoe",
+      "slug": "shoe",
+      "permalink": "https://www.wethergate.co.zw/product/shoe/",
+      "description": "Shoe",
+      "price": 45,
+      "regularPrice": 45,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Footwear",
+          "slug": "protective-footwear"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27758-1280.webp",
+          "small": "/images/product-27758-360.webp",
+          "smallWidth": 350,
+          "width": 1000,
+          "height": 1028,
+          "originalWidth": 1000,
+          "originalHeight": 1028,
+          "alt": "Shoe",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/444480797_1006498701479378_3311000225586983627_n-1.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28032,
+      "name": "Earmuff",
+      "slug": "earmuff",
+      "permalink": "https://www.wethergate.co.zw/product/earmuff/",
+      "description": "Earmuff",
+      "price": 10,
+      "regularPrice": 10,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Hearing Protection",
+          "slug": "hearing-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27756-1280.webp",
+          "small": "/images/product-27756-360.webp",
+          "smallWidth": 360,
+          "width": 600,
+          "height": 600,
+          "originalWidth": 600,
+          "originalHeight": 600,
+          "alt": "Earmuff",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/445066527_1006501784812403_1695084680052006023_n-1.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28028,
+      "name": "Reflective jacket",
+      "slug": "reflective-jacket",
+      "permalink": "https://www.wethergate.co.zw/product/reflective-jacket/",
+      "description": "Reflective jacket",
+      "price": 20,
+      "regularPrice": 20,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Clothing",
+          "slug": "protective-clothing"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27752-1280.webp",
+          "small": "/images/product-27752-360.webp",
+          "smallWidth": 360,
+          "width": 599,
+          "height": 416,
+          "originalWidth": 599,
+          "originalHeight": 416,
+          "alt": "Reflective jacket",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/442478976_1007460158049899_4722094769222289164_n-1.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28026,
+      "name": "Safety shoe",
+      "slug": "safety-shoe",
+      "permalink": "https://www.wethergate.co.zw/product/safety-shoe/",
+      "description": "Safety shoe",
+      "price": 60,
+      "regularPrice": 60,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Footwear",
+          "slug": "protective-footwear"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27720-1280.webp",
+          "small": "/images/product-27720-360.webp",
+          "smallWidth": 360,
+          "width": 382,
+          "height": 286,
+          "originalWidth": 382,
+          "originalHeight": 286,
+          "alt": "Safety shoe",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/444179574_1007461318049783_2262459522055516105_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28024,
+      "name": "Safety shoes kono",
+      "slug": "safety-shoes-kono",
+      "permalink": "https://www.wethergate.co.zw/product/safety-shoes-kono/",
+      "description": "Safety shoes kono",
+      "price": 25,
+      "regularPrice": 25,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Footwear",
+          "slug": "protective-footwear"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27750-1280.webp",
+          "small": "/images/product-27750-360.webp",
+          "smallWidth": 360,
+          "width": 1000,
+          "height": 880,
+          "originalWidth": 1000,
+          "originalHeight": 880,
+          "alt": "Safety shoes kono",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441910637_1007462058049709_7808005917000251969_n-1.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28022,
+      "name": "Reflective vests",
+      "slug": "reflective-vests",
+      "permalink": "https://www.wethergate.co.zw/product/reflective-vests/",
+      "description": "Reflective vests",
+      "price": 12,
+      "regularPrice": 12,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Clothing",
+          "slug": "protective-clothing"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27749-1280.webp",
+          "small": "/images/product-27749-360.webp",
+          "smallWidth": 244,
+          "width": 244,
+          "height": 338,
+          "originalWidth": 244,
+          "originalHeight": 338,
+          "alt": "Reflective vests",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/442498705_1007462798049635_3922774794220584099_n-1.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28019,
+      "name": "Safety shoe pioneer Black/brown",
+      "slug": "safety-shoe-pioneer-black-brown",
+      "permalink": "https://www.wethergate.co.zw/product/safety-shoe-pioneer-black-brown/",
+      "description": "Safety shoe pioneer Black/brown",
+      "price": 35,
+      "regularPrice": 35,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Footwear",
+          "slug": "protective-footwear"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27723-1280.webp",
+          "small": "/images/product-27723-360.webp",
+          "smallWidth": 360,
+          "width": 400,
+          "height": 363,
+          "originalWidth": 400,
+          "originalHeight": 363,
+          "alt": "Safety shoe pioneer Black/brown",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/444203354_1007463824716199_6095889876833861993_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28017,
+      "name": "Flame retardant worksuits",
+      "slug": "flame-retardant-worksuits",
+      "permalink": "https://www.wethergate.co.zw/product/flame-retardant-worksuits/",
+      "description": "Flame retardant worksuits",
+      "price": 40,
+      "regularPrice": 40,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Clothing",
+          "slug": "protective-clothing"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27744-1280.webp",
+          "small": "/images/product-27744-360.webp",
+          "smallWidth": 360,
+          "width": 577,
+          "height": 433,
+          "originalWidth": 577,
+          "originalHeight": 433,
+          "alt": "Flame retardant worksuits",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441927944_1007467478049167_504917603475205852_n-1.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28015,
+      "name": "Sleeping bag",
+      "slug": "sleeping-bag",
+      "permalink": "https://www.wethergate.co.zw/product/sleeping-bag/",
+      "description": "Sleeping bag",
+      "price": 25,
+      "regularPrice": 25,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Other",
+          "slug": "other"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27726-1280.webp",
+          "small": "/images/product-27726-360.webp",
+          "smallWidth": 360,
+          "width": 800,
+          "height": 800,
+          "originalWidth": 800,
+          "originalHeight": 800,
+          "alt": "Sleeping bag",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/444204625_1007570054705576_5150217998469042191_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28013,
+      "name": "Overshoes pack of 100",
+      "slug": "overshoes-pack-of-100",
+      "permalink": "https://www.wethergate.co.zw/product/overshoes-pack-of-100/",
+      "description": "Overshoes pack of 100",
+      "price": 3,
+      "regularPrice": 3,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Footwear",
+          "slug": "protective-footwear"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27734-1280.webp",
+          "small": "/images/product-27734-360.webp",
+          "smallWidth": 360,
+          "width": 612,
+          "height": 407,
+          "originalWidth": 612,
+          "originalHeight": 407,
+          "alt": "Overshoes pack of 100",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/444964665_1007575278038387_4919698966240864818_n-1.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28011,
+      "name": "Hairnets pack of 100",
+      "slug": "hairnets-pack-of-100",
+      "permalink": "https://www.wethergate.co.zw/product/hairnets-pack-of-100/",
+      "description": "Hairnets pack of 100",
+      "price": 6,
+      "regularPrice": 6,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Head Protection",
+          "slug": "head-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27728-1280.webp",
+          "small": "/images/product-27728-360.webp",
+          "smallWidth": 360,
+          "width": 600,
+          "height": 453,
+          "originalWidth": 600,
+          "originalHeight": 453,
+          "alt": "Hairnets pack of 100",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/444202069_1007577111371537_4085452375804867928_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28009,
+      "name": "Shaft sinking suits",
+      "slug": "shaft-sinking-suits",
+      "permalink": "https://www.wethergate.co.zw/product/shaft-sinking-suits/",
+      "description": "Shaft sinking suits",
+      "price": 45,
+      "regularPrice": 45,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Clothing",
+          "slug": "protective-clothing"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27729-1280.webp",
+          "small": "/images/product-27729-360.webp",
+          "smallWidth": 360,
+          "width": 600,
+          "height": 453,
+          "originalWidth": 600,
+          "originalHeight": 453,
+          "alt": "Shaft sinking suits",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/445569619_1008255141303734_7517908935277824822_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28006,
+      "name": "White gumboots",
+      "slug": "white-gumboots",
+      "permalink": "https://www.wethergate.co.zw/product/white-gumboots/",
+      "description": "White gumboots",
+      "price": 12,
+      "regularPrice": 12,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Footwear",
+          "slug": "protective-footwear"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27730-1280.webp",
+          "small": "/images/product-27730-360.webp",
+          "smallWidth": 360,
+          "width": 500,
+          "height": 500,
+          "originalWidth": 500,
+          "originalHeight": 500,
+          "alt": "White gumboots",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/445197979_1008255644637017_6756931066811177026_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28004,
+      "name": "Labcoat",
+      "slug": "labcoat",
+      "permalink": "https://www.wethergate.co.zw/product/labcoat/",
+      "description": "Labcoat",
+      "price": 10,
+      "regularPrice": 10,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Clothing",
+          "slug": "protective-clothing"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27731-1280.webp",
+          "small": "/images/product-27731-360.webp",
+          "smallWidth": 360,
+          "width": 1080,
+          "height": 1080,
+          "originalWidth": 1080,
+          "originalHeight": 1080,
+          "alt": "Labcoat",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441881948_1008256191303629_909239952127640103_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28002,
+      "name": "Kit bag",
+      "slug": "kit-bag",
+      "permalink": "https://www.wethergate.co.zw/product/kit-bag/",
+      "description": "Kit bag",
+      "price": 20,
+      "regularPrice": 20,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Other",
+          "slug": "other"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27732-1280.webp",
+          "small": "/images/product-27732-360.webp",
+          "smallWidth": 360,
+          "width": 600,
+          "height": 450,
+          "originalWidth": 600,
+          "originalHeight": 450,
+          "alt": "Kit bag",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/444990661_1008256587970256_2246387337161395053_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28000,
+      "name": "Leather sparts",
+      "slug": "leather-sparts",
+      "permalink": "https://www.wethergate.co.zw/product/leather-sparts/",
+      "description": "Leather sparts",
+      "price": 8,
+      "regularPrice": 8,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Footwear",
+          "slug": "protective-footwear"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27733-1280.webp",
+          "small": "/images/product-27733-360.webp",
+          "smallWidth": 360,
+          "width": 1080,
+          "height": 1080,
+          "originalWidth": 1080,
+          "originalHeight": 1080,
+          "alt": "Leather sparts",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441881711_1008256994636882_7497532939470767469_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27998,
+      "name": "Pvc aprons",
+      "slug": "pvc-aprons",
+      "permalink": "https://www.wethergate.co.zw/product/pvc-aprons/",
+      "description": "Pvc aprons",
+      "price": 6,
+      "regularPrice": 6,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Clothing",
+          "slug": "protective-clothing"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27735-1280.webp",
+          "small": "/images/product-27735-360.webp",
+          "smallWidth": 360,
+          "width": 1024,
+          "height": 1024,
+          "originalWidth": 1024,
+          "originalHeight": 1024,
+          "alt": "Pvc aprons",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441879940_1008258434636738_3957954821884883805_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27996,
+      "name": "Spectacles",
+      "slug": "spectacles",
+      "permalink": "https://www.wethergate.co.zw/product/spectacles/",
+      "description": "Spectacles",
+      "price": 1,
+      "regularPrice": 1,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Eye & Face Protection",
+          "slug": "eye-face-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27737-1280.webp",
+          "small": "/images/product-27737-360.webp",
+          "smallWidth": 360,
+          "width": 1000,
+          "height": 1000,
+          "originalWidth": 1000,
+          "originalHeight": 1000,
+          "alt": "Spectacles",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441902373_1008713741257874_3711853726371190320_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27994,
+      "name": "Ear muffs",
+      "slug": "ear-muffs",
+      "permalink": "https://www.wethergate.co.zw/product/ear-muffs/",
+      "description": "Ear muffs",
+      "price": 4,
+      "regularPrice": 4,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Hearing Protection",
+          "slug": "hearing-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27738-1280.webp",
+          "small": "/images/product-27738-360.webp",
+          "smallWidth": 360,
+          "width": 600,
+          "height": 600,
+          "originalWidth": 600,
+          "originalHeight": 600,
+          "alt": "Ear muffs",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/446889792_1008714704591111_4644105450659055000_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27992,
+      "name": "Latex examination gloves",
+      "slug": "latex-examination-gloves",
+      "permalink": "https://www.wethergate.co.zw/product/latex-examination-gloves/",
+      "description": "Latex examination gloves",
+      "price": 5,
+      "regularPrice": 5,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Hand Protection",
+          "slug": "hand-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27754-1280.webp",
+          "small": "/images/product-27754-360.webp",
+          "smallWidth": 360,
+          "width": 500,
+          "height": 500,
+          "originalWidth": 500,
+          "originalHeight": 500,
+          "alt": "Latex examination gloves",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/444166783_1008824644580117_2189537405250418198_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27990,
+      "name": "Dust mask",
+      "slug": "dust-mask",
+      "permalink": "https://www.wethergate.co.zw/product/dust-mask/",
+      "description": "Dust mask",
+      "price": 1,
+      "regularPrice": 1,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Respiratory Protection",
+          "slug": "respiratory-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27759-1280.webp",
+          "small": "/images/product-27759-360.webp",
+          "smallWidth": 360,
+          "width": 500,
+          "height": 500,
+          "originalWidth": 500,
+          "originalHeight": 500,
+          "alt": "Dust mask",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/447004373_1008834281245820_6823150641155393098_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27988,
+      "name": "Rainsuits",
+      "slug": "rainsuits",
+      "permalink": "https://www.wethergate.co.zw/product/rainsuits/",
+      "description": "Rainsuits",
+      "price": 10,
+      "regularPrice": 10,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Clothing",
+          "slug": "protective-clothing"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27763-1280.webp",
+          "small": "/images/product-27763-360.webp",
+          "smallWidth": 360,
+          "width": 1080,
+          "height": 1080,
+          "originalWidth": 1080,
+          "originalHeight": 1080,
+          "alt": "Rainsuits",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441903036_1008835537912361_9129485393784278094_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27986,
+      "name": "Raincoat",
+      "slug": "raincoat",
+      "permalink": "https://www.wethergate.co.zw/product/raincoat/",
+      "description": "Raincoat",
+      "price": 9,
+      "regularPrice": 9,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Clothing",
+          "slug": "protective-clothing"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27765-1280.webp",
+          "small": "/images/product-27765-360.webp",
+          "smallWidth": 199,
+          "width": 598,
+          "height": 1080,
+          "originalWidth": 598,
+          "originalHeight": 1080,
+          "alt": "Raincoat",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441881752_1008835951245653_4926859559931381416_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27983,
+      "name": "Gumboots stc",
+      "slug": "gumboots-stc",
+      "permalink": "https://www.wethergate.co.zw/product/gumboots-stc/",
+      "description": "Gumboots stc",
+      "price": 12,
+      "regularPrice": 12,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Footwear",
+          "slug": "protective-footwear"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27766-1280.webp",
+          "small": "/images/product-27766-360.webp",
+          "smallWidth": 360,
+          "width": 1000,
+          "height": 1000,
+          "originalWidth": 1000,
+          "originalHeight": 1000,
+          "alt": "Gumboots stc",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441867063_1008836434578938_6986365521472347765_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27981,
+      "name": "Gumboots",
+      "slug": "gumboots",
+      "permalink": "https://www.wethergate.co.zw/product/gumboots/",
+      "description": "Gumboots",
+      "price": 8,
+      "regularPrice": 8,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Footwear",
+          "slug": "protective-footwear"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27768-1280.webp",
+          "small": "/images/product-27768-360.webp",
+          "smallWidth": 300,
+          "width": 300,
+          "height": 300,
+          "originalWidth": 300,
+          "originalHeight": 300,
+          "alt": "Gumboots",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/446863965_1008846907911224_2903966398932474114_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27973,
+      "name": "Barrier net",
+      "slug": "barrier-net",
+      "permalink": "https://www.wethergate.co.zw/product/barrier-net/",
+      "description": "Barrier net",
+      "price": 20,
+      "regularPrice": 20,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Other",
+          "slug": "other"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27770-1280.webp",
+          "small": "/images/product-27770-360.webp",
+          "smallWidth": 360,
+          "width": 1080,
+          "height": 1080,
+          "originalWidth": 1080,
+          "originalHeight": 1080,
+          "alt": "Barrier net",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441898897_1009249627870952_873045597921415742_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27971,
+      "name": "Respirators",
+      "slug": "respirators",
+      "permalink": "https://www.wethergate.co.zw/product/respirators/",
+      "description": "Respirators",
+      "price": 15,
+      "regularPrice": 15,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Respiratory Protection",
+          "slug": "respiratory-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27780-1280.webp",
+          "small": "/images/product-27780-360.webp",
+          "smallWidth": 360,
+          "width": 600,
+          "height": 600,
+          "originalWidth": 600,
+          "originalHeight": 600,
+          "alt": "Respirators",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/445174535_1009394861189762_3437497448225830838_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27969,
+      "name": "Grinding goggles",
+      "slug": "grinding-goggles",
+      "permalink": "https://www.wethergate.co.zw/product/grinding-goggles/",
+      "description": "Grinding goggles",
+      "price": 1.5,
+      "regularPrice": 1.5,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Eye & Face Protection",
+          "slug": "eye-face-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27782-1280.webp",
+          "small": "/images/product-27782-360.webp",
+          "smallWidth": 300,
+          "width": 300,
+          "height": 300,
+          "originalWidth": 300,
+          "originalHeight": 300,
+          "alt": "Grinding goggles",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/445751542_1009400564522525_5754240397727632746_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27967,
+      "name": "Heat resistant gloves",
+      "slug": "heat-resistant-gloves",
+      "permalink": "https://www.wethergate.co.zw/product/heat-resistant-gloves/",
+      "description": "Heat resistant gloves",
+      "price": 7,
+      "regularPrice": 7,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Hand Protection",
+          "slug": "hand-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27783-1280.webp",
+          "small": "/images/product-27783-360.webp",
+          "smallWidth": 360,
+          "width": 600,
+          "height": 600,
+          "originalWidth": 600,
+          "originalHeight": 600,
+          "alt": "Heat resistant gloves",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/445793480_1009401777855737_1948403219119254483_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27965,
+      "name": "Mutton cloth",
+      "slug": "mutton-cloth",
+      "permalink": "https://www.wethergate.co.zw/product/mutton-cloth/",
+      "description": "Mutton cloth",
+      "price": 6,
+      "regularPrice": 6,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Other",
+          "slug": "other"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27785-1280.webp",
+          "small": "/images/product-27785-360.webp",
+          "smallWidth": 360,
+          "width": 1280,
+          "height": 1280,
+          "originalWidth": 1280,
+          "originalHeight": 1280,
+          "alt": "Mutton cloth",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441877707_1010139647781950_7408066571352675066_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27963,
+      "name": "Maxeco safety shoe",
+      "slug": "maxeco-safety-shoe",
+      "permalink": "https://www.wethergate.co.zw/product/maxeco-safety-shoe/",
+      "description": "Maxeco safety shoe",
+      "price": 35,
+      "regularPrice": 35,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Footwear",
+          "slug": "protective-footwear"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27786-1280.webp",
+          "small": "/images/product-27786-360.webp",
+          "smallWidth": 360,
+          "width": 600,
+          "height": 600,
+          "originalWidth": 600,
+          "originalHeight": 600,
+          "alt": "Maxeco safety shoe",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/447029533_1010150937780821_6667886578087772782_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27961,
+      "name": "Cardigan jersey sleeveless",
+      "slug": "cardigan-jersey-sleeveless",
+      "permalink": "https://www.wethergate.co.zw/product/cardigan-jersey-sleeveless/",
+      "description": "Cardigan jersey sleeveless",
+      "price": 10,
+      "regularPrice": 10,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Other",
+          "slug": "other"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27787-1280.webp",
+          "small": "/images/product-27787-360.webp",
+          "smallWidth": 295,
+          "width": 982,
+          "height": 1200,
+          "originalWidth": 982,
+          "originalHeight": 1200,
+          "alt": "Cardigan jersey sleeveless",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441868375_1010167377779177_2138288102952014746_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27959,
+      "name": "Egoli gumboots",
+      "slug": "egoli-gumboots",
+      "permalink": "https://www.wethergate.co.zw/product/egoli-gumboots/",
+      "description": "Egoli gumboots",
+      "price": 16,
+      "regularPrice": 16,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Footwear",
+          "slug": "protective-footwear"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27788-1280.webp",
+          "small": "/images/product-27788-360.webp",
+          "smallWidth": 360,
+          "width": 1000,
+          "height": 1000,
+          "originalWidth": 1000,
+          "originalHeight": 1000,
+          "alt": "Egoli gumboots",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441876968_1010475427748372_788765423806219951_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27957,
+      "name": "Anorak for school kids",
+      "slug": "anorak-for-school-kids",
+      "permalink": "https://www.wethergate.co.zw/product/anorak-for-school-kids/",
+      "description": "Anorak for school kids",
+      "price": 25,
+      "regularPrice": 25,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Other",
+          "slug": "other"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27789-1280.webp",
+          "small": "/images/product-27789-360.webp",
+          "smallWidth": 230,
+          "width": 818,
+          "height": 1280,
+          "originalWidth": 818,
+          "originalHeight": 1280,
+          "alt": "Anorak for school kids",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441884637_1012807984181783_2447682895347131347_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27955,
+      "name": "Puffer jackets sleeveless",
+      "slug": "puffer-jackets-sleeveless",
+      "permalink": "https://www.wethergate.co.zw/product/puffer-jackets-sleeveless/",
+      "description": "Puffer jackets sleeveless",
+      "price": 20,
+      "regularPrice": 20,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Other",
+          "slug": "other"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27790-1280.webp",
+          "small": "/images/product-27790-360.webp",
+          "smallWidth": 360,
+          "width": 400,
+          "height": 400,
+          "originalWidth": 400,
+          "originalHeight": 400,
+          "alt": "Puffer jackets sleeveless",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/447778562_1012808580848390_1612813755032194681_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27953,
+      "name": "Pig skin gloves",
+      "slug": "pig-skin-gloves",
+      "permalink": "https://www.wethergate.co.zw/product/pig-skin-gloves/",
+      "description": "Pig skin gloves",
+      "price": 5,
+      "regularPrice": 5,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Hand Protection",
+          "slug": "hand-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27792-1280.webp",
+          "small": "/images/product-27792-360.webp",
+          "smallWidth": 275,
+          "width": 978,
+          "height": 1280,
+          "originalWidth": 1564,
+          "originalHeight": 2048,
+          "alt": "Pig skin gloves",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441887770_1012823610846887_3398206171951326075_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27950,
+      "name": "Goat skin gloves",
+      "slug": "goat-skin-gloves",
+      "permalink": "https://www.wethergate.co.zw/product/goat-skin-gloves/",
+      "description": "Goat skin gloves",
+      "price": 5,
+      "regularPrice": 5,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Hand Protection",
+          "slug": "hand-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27793-1280.webp",
+          "small": "/images/product-27793-360.webp",
+          "smallWidth": 360,
+          "width": 839,
+          "height": 634,
+          "originalWidth": 839,
+          "originalHeight": 634,
+          "alt": "Goat skin gloves",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/447630458_1012824107513504_6059741109145041188_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27944,
+      "name": "Pvc gloves",
+      "slug": "pvc-gloves",
+      "permalink": "https://www.wethergate.co.zw/product/pvc-gloves/",
+      "description": "",
+      "price": 2,
+      "regularPrice": 2,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": true,
+      "categories": [
+        {
+          "name": "Hand Protection",
+          "slug": "hand-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27794-1280.webp",
+          "small": "/images/product-27794-360.webp",
+          "smallWidth": 360,
+          "width": 841,
+          "height": 636,
+          "originalWidth": 841,
+          "originalHeight": 636,
+          "alt": "Pvc gloves",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/447692788_1012824577513457_2375673972717423425_n.jpg"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "size",
+          "terms": [
+            "Short",
+            "Long"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 27942,
+      "name": "Leather gloves long",
+      "slug": "leather-gloves-long",
+      "permalink": "https://www.wethergate.co.zw/product/leather-gloves-long/",
+      "description": "Leather gloves long",
+      "price": 5,
+      "regularPrice": 5,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Hand Protection",
+          "slug": "hand-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27796-1280.webp",
+          "small": "/images/product-27796-360.webp",
+          "smallWidth": 360,
+          "width": 839,
+          "height": 634,
+          "originalWidth": 839,
+          "originalHeight": 634,
+          "alt": "Leather gloves long",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/447634923_1012824894180092_8361760622317945116_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27940,
+      "name": "Leather gloves short",
+      "slug": "leather-gloves-short",
+      "permalink": "https://www.wethergate.co.zw/product/leather-gloves-short/",
+      "description": "Leather gloves short",
+      "price": 3,
+      "regularPrice": 3,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Hand Protection",
+          "slug": "hand-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27798-1280.webp",
+          "small": "/images/product-27798-360.webp",
+          "smallWidth": 360,
+          "width": 839,
+          "height": 634,
+          "originalWidth": 839,
+          "originalHeight": 634,
+          "alt": "Leather gloves short",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/447777234_1012825160846732_2459935018879373310_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27938,
+      "name": "Maid uniform",
+      "slug": "maid-uniform",
+      "permalink": "https://www.wethergate.co.zw/product/maid-uniform/",
+      "description": "Maid uniform",
+      "price": 19,
+      "regularPrice": 19,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Clothing",
+          "slug": "protective-clothing"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27799-1280.webp",
+          "small": "/images/product-27799-360.webp",
+          "smallWidth": 360,
+          "width": 1000,
+          "height": 1000,
+          "originalWidth": 1000,
+          "originalHeight": 1000,
+          "alt": "Maid uniform",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441881390_1012981284164453_5344544379150379919_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27935,
+      "name": "Respirators double cartridge",
+      "slug": "respirators-double-cartridge",
+      "permalink": "https://www.wethergate.co.zw/product/respirators-double-cartridge/",
+      "description": "Respirators double cartridge",
+      "price": 12,
+      "regularPrice": 12,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Respiratory Protection",
+          "slug": "respiratory-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27800-1280.webp",
+          "small": "/images/product-27800-360.webp",
+          "smallWidth": 360,
+          "width": 1000,
+          "height": 1000,
+          "originalWidth": 1000,
+          "originalHeight": 1000,
+          "alt": "Respirators double cartridge",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441926359_1012981624164419_2657895477275523093_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27933,
+      "name": "Respirator single cartridge",
+      "slug": "respirator-single-cartridge",
+      "permalink": "https://www.wethergate.co.zw/product/respirator-single-cartridge/",
+      "description": "Respirator single cartridge",
+      "price": 9,
+      "regularPrice": 9,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Respiratory Protection",
+          "slug": "respiratory-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27801-1280.webp",
+          "small": "/images/product-27801-360.webp",
+          "smallWidth": 360,
+          "width": 1000,
+          "height": 1000,
+          "originalWidth": 1000,
+          "originalHeight": 1000,
+          "alt": "Respirator single cartridge",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441881227_1012981967497718_6751378883139969127_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27931,
+      "name": "Tommy shoes",
+      "slug": "tommy-shoes",
+      "permalink": "https://www.wethergate.co.zw/product/tommy-shoes/",
+      "description": "Tommy shoes",
+      "price": 10,
+      "regularPrice": 10,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Footwear",
+          "slug": "protective-footwear"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27802-1280.webp",
+          "small": "/images/product-27802-360.webp",
+          "smallWidth": 360,
+          "width": 1000,
+          "height": 1000,
+          "originalWidth": 1000,
+          "originalHeight": 1000,
+          "alt": "Tommy shoes",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441873999_1012982347497680_7384103631341219694_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27929,
+      "name": "Farmer shoes",
+      "slug": "farmer-shoes",
+      "permalink": "https://www.wethergate.co.zw/product/farmer-shoes/",
+      "description": "Farmer shoes",
+      "price": 35,
+      "regularPrice": 35,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Footwear",
+          "slug": "protective-footwear"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27806-1280.webp",
+          "small": "/images/product-27806-360.webp",
+          "smallWidth": 360,
+          "width": 1000,
+          "height": 1000,
+          "originalWidth": 1000,
+          "originalHeight": 1000,
+          "alt": "Farmer shoes",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441868515_1012982584164323_5640226981744923586_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27926,
+      "name": "Security shoe",
+      "slug": "security-shoe",
+      "permalink": "https://www.wethergate.co.zw/product/security-shoe/",
+      "description": "Security shoe",
+      "price": 40,
+      "regularPrice": 40,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Footwear",
+          "slug": "protective-footwear"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27809-1280.webp",
+          "small": "/images/product-27809-360.webp",
+          "smallWidth": 360,
+          "width": 1000,
+          "height": 1000,
+          "originalWidth": 1000,
+          "originalHeight": 1000,
+          "alt": "Security shoe",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441874553_1012982907497624_5797674617843545262_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27924,
+      "name": "Raincap",
+      "slug": "raincap",
+      "permalink": "https://www.wethergate.co.zw/product/raincap/",
+      "description": "Raincap",
+      "price": 9,
+      "regularPrice": 9,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Clothing",
+          "slug": "protective-clothing"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27811-1280.webp",
+          "small": "/images/product-27811-360.webp",
+          "smallWidth": 360,
+          "width": 1000,
+          "height": 1000,
+          "originalWidth": 1000,
+          "originalHeight": 1000,
+          "alt": "Raincap",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441876828_1012983220830926_512132580512542541_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27922,
+      "name": "Food bag",
+      "slug": "food-bag",
+      "permalink": "https://www.wethergate.co.zw/product/food-bag/",
+      "description": "Food bag",
+      "price": 12,
+      "regularPrice": 12,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Other",
+          "slug": "other"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27813-1280.webp",
+          "small": "/images/product-27813-360.webp",
+          "smallWidth": 360,
+          "width": 1080,
+          "height": 810,
+          "originalWidth": 1080,
+          "originalHeight": 810,
+          "alt": "Food bag",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441884419_1013139940815254_5570492071927890444_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 27919,
+      "name": "Bunny jackets",
+      "slug": "bunny-jackets",
+      "permalink": "https://www.wethergate.co.zw/product/bunny-jackets/",
+      "description": "Bunny jackets",
+      "price": 40,
+      "regularPrice": 40,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Clothing",
+          "slug": "protective-clothing"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27814-1280.webp",
+          "small": "/images/product-27814-360.webp",
+          "smallWidth": 360,
+          "width": 1080,
+          "height": 803,
+          "originalWidth": 1080,
+          "originalHeight": 803,
+          "alt": "Bunny jackets",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441884385_1014160490713199_4118943972338050201_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28367,
+      "name": "Nurses jersey",
+      "slug": "nurses-jersey",
+      "permalink": "https://www.wethergate.co.zw/product/nurses-jersey/",
+      "description": "",
+      "price": 20,
+      "regularPrice": 20,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Other",
+          "slug": "other"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-28373-1280.webp",
+          "small": "/images/product-28373-360.webp",
+          "smallWidth": 356,
+          "width": 1242,
+          "height": 1256,
+          "originalWidth": 1242,
+          "originalHeight": 1256,
+          "alt": "Nurses jersey",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/10/IMG_4623.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28364,
+      "name": "Household gloves",
+      "slug": "household-gloves",
+      "permalink": "https://www.wethergate.co.zw/product/household-gloves/",
+      "description": "",
+      "price": 1,
+      "regularPrice": 1,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Hand Protection",
+          "slug": "hand-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-28376-1280.webp",
+          "small": "/images/product-28376-360.webp",
+          "smallWidth": 360,
+          "width": 400,
+          "height": 370,
+          "originalWidth": 400,
+          "originalHeight": 370,
+          "alt": "Household gloves",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/10/459681357_3798259983723018_4040688800665146298_n.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28362,
+      "name": "Cap lamp belt",
+      "slug": "cap-lamp-belt-2",
+      "permalink": "https://www.wethergate.co.zw/product/cap-lamp-belt-2/",
+      "description": "",
+      "price": 10,
+      "regularPrice": 10,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Head Protection",
+          "slug": "head-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-28372-1280.webp",
+          "small": "/images/product-28372-360.webp",
+          "smallWidth": 360,
+          "width": 1242,
+          "height": 1124,
+          "originalWidth": 1242,
+          "originalHeight": 1124,
+          "alt": "Cap lamp belt",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/10/IMG_4624.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28360,
+      "name": "Scrubs",
+      "slug": "scrubs",
+      "permalink": "https://www.wethergate.co.zw/product/scrubs/",
+      "description": "",
+      "price": 20,
+      "regularPrice": 20,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Clothing",
+          "slug": "protective-clothing"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-28375-1280.webp",
+          "small": "/images/product-28375-360.webp",
+          "smallWidth": 327,
+          "width": 1161,
+          "height": 1280,
+          "originalWidth": 1242,
+          "originalHeight": 1369,
+          "alt": "Scrubs",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/10/IMG_4625.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28358,
+      "name": "Cardigan button jersey",
+      "slug": "cardigan-button-jersey",
+      "permalink": "https://www.wethergate.co.zw/product/cardigan-button-jersey/",
+      "description": "",
+      "price": 20,
+      "regularPrice": 20,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Other",
+          "slug": "other"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-28374-1280.webp",
+          "small": "/images/product-28374-360.webp",
+          "smallWidth": 342,
+          "width": 1217,
+          "height": 1280,
+          "originalWidth": 1242,
+          "originalHeight": 1306,
+          "alt": "Cardigan button jersey",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/10/IMG_4626.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28356,
+      "name": "Custom-made Worksuits",
+      "slug": "custom-made-worksuits",
+      "permalink": "https://www.wethergate.co.zw/product/custom-made-worksuits/",
+      "description": "",
+      "price": 25,
+      "regularPrice": 25,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Clothing",
+          "slug": "protective-clothing"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-28371-1280.webp",
+          "small": "/images/product-28371-360.webp",
+          "smallWidth": 335,
+          "width": 983,
+          "height": 1057,
+          "originalWidth": 983,
+          "originalHeight": 1057,
+          "alt": "Custom-made Worksuits",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/10/IMG_4627.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28353,
+      "name": "Doctors and nurses scrabs",
+      "slug": "doctors-and-nurses-scrabs",
+      "permalink": "https://www.wethergate.co.zw/product/doctors-and-nurses-scrabs/",
+      "description": "",
+      "price": 25,
+      "regularPrice": 25,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Clothing",
+          "slug": "protective-clothing"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-28370-1280.webp",
+          "small": "/images/product-28370-360.webp",
+          "smallWidth": 323,
+          "width": 1148,
+          "height": 1280,
+          "originalWidth": 1242,
+          "originalHeight": 1385,
+          "alt": "Doctors and nurses scrabs",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/10/IMG_4628.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 28351,
+      "name": "Vests",
+      "slug": "vests",
+      "permalink": "https://www.wethergate.co.zw/product/vests/",
+      "description": "",
+      "price": 4,
+      "regularPrice": 4,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Clothing",
+          "slug": "protective-clothing"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-28369-1280.webp",
+          "small": "/images/product-28369-360.webp",
+          "smallWidth": 360,
+          "width": 1280,
+          "height": 1280,
+          "originalWidth": 2000,
+          "originalHeight": 2000,
+          "alt": "Vests",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/10/Value-Lime-Reflective-Vest-with-Zip-ID-Pocket-copy.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": 411,
+      "name": "Nitrile gloves",
+      "slug": "nitrile-gloves",
+      "permalink": "https://www.wethergate.co.zw/product/nitrile-gloves/",
+      "description": "Nitrile gloves",
+      "price": 2.2,
+      "regularPrice": 2.2,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Hand Protection",
+          "slug": "hand-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27747-1280.webp",
+          "small": "/images/product-27747-360.webp",
+          "smallWidth": 295,
+          "width": 820,
+          "height": 1000,
+          "originalWidth": 820,
+          "originalHeight": 1000,
+          "alt": "Nitrile gloves",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441901843_1008823711246877_2195476166524298248_n.jpg"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Brand",
+          "terms": []
+        },
+        {
+          "name": "Color",
+          "terms": []
+        }
+      ]
+    },
+    {
+      "id": 395,
+      "name": "Rubber gloves",
+      "slug": "rubber-gloves",
+      "permalink": "https://www.wethergate.co.zw/product/rubber-gloves/",
+      "description": "Rubber gloves",
+      "price": 4,
+      "regularPrice": 4,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Hand Protection",
+          "slug": "hand-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27753-1280.webp",
+          "small": "/images/product-27753-360.webp",
+          "smallWidth": 272,
+          "width": 966,
+          "height": 1280,
+          "originalWidth": 1132,
+          "originalHeight": 1500,
+          "alt": "Rubber gloves",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441910561_1008824194580162_511437644606175612_n.jpg"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Brand",
+          "terms": []
+        },
+        {
+          "name": "Color",
+          "terms": []
+        }
+      ]
+    },
+    {
+      "id": 381,
+      "name": "Full face masks",
+      "slug": "full-face-masks",
+      "permalink": "https://www.wethergate.co.zw/product/full-face-masks/",
+      "description": "Full face masks",
+      "price": 280,
+      "regularPrice": 280,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Eye & Face Protection",
+          "slug": "eye-face-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27775-1280.webp",
+          "small": "/images/product-27775-360.webp",
+          "smallWidth": 360,
+          "width": 600,
+          "height": 600,
+          "originalWidth": 600,
+          "originalHeight": 600,
+          "alt": "Full face masks",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/445757264_1009394471189801_8808893033017918480_n.jpg"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Brand",
+          "terms": []
+        },
+        {
+          "name": "Color",
+          "terms": []
+        },
+        {
+          "name": "Size",
+          "terms": []
+        }
+      ]
+    },
+    {
+      "id": 372,
+      "name": "Disposable DUST MUSK",
+      "slug": "disposable-dust-musk",
+      "permalink": "https://www.wethergate.co.zw/product/disposable-dust-musk/",
+      "description": "Disposable DUST MUSK",
+      "price": 3,
+      "regularPrice": 3,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Eye & Face Protection",
+          "slug": "eye-face-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27875-1280.webp",
+          "small": "/images/product-27875-360.webp",
+          "smallWidth": 360,
+          "width": 900,
+          "height": 900,
+          "originalWidth": 900,
+          "originalHeight": 900,
+          "alt": "Disposable DUST MUSK",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/11054382_1611532109062494_3821784795106537447_n-2.jpg"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Color",
+          "terms": []
+        },
+        {
+          "name": "Brand",
+          "terms": []
+        }
+      ]
+    },
+    {
+      "id": 361,
+      "name": "Helmets",
+      "slug": "helmets",
+      "permalink": "https://www.wethergate.co.zw/product/helmets/",
+      "description": "Helmets",
+      "price": 2,
+      "regularPrice": 2,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Head Protection",
+          "slug": "head-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27717-1280.webp",
+          "small": "/images/product-27717-360.webp",
+          "smallWidth": 360,
+          "width": 1080,
+          "height": 917,
+          "originalWidth": 1080,
+          "originalHeight": 917,
+          "alt": "Helmets",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/444485452_1006500564812525_4289837460156951027_n.jpg"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Brand",
+          "terms": []
+        }
+      ]
+    },
+    {
+      "id": 334,
+      "name": "Cap lamp belt",
+      "slug": "cap-lamp-belt",
+      "permalink": "https://www.wethergate.co.zw/product/cap-lamp-belt/",
+      "description": "Cap lamp belt",
+      "price": 15,
+      "regularPrice": 15,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Fall Protection",
+          "slug": "fall-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27760-1280.webp",
+          "small": "/images/product-27760-360.webp",
+          "smallWidth": 360,
+          "width": 800,
+          "height": 800,
+          "originalWidth": 800,
+          "originalHeight": 800,
+          "alt": "Cap lamp belt",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/445077292_1008834917912423_9088283362137740900_n.jpg"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Brand",
+          "terms": []
+        },
+        {
+          "name": "Material",
+          "terms": [
+            "Wood"
+          ]
+        },
+        {
+          "name": "Height",
+          "terms": [
+            "79.5 cm"
+          ]
+        },
+        {
+          "name": "Length",
+          "terms": [
+            "46.5 cm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 323,
+      "name": "Corded EAR PLUGS",
+      "slug": "corded-ear-plugs",
+      "permalink": "https://www.wethergate.co.zw/product/corded-ear-plugs/",
+      "description": "Corded EAR PLUGS",
+      "price": 0.24,
+      "regularPrice": 0.24,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Hearing Protection",
+          "slug": "hearing-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27858-1280.webp",
+          "small": "/images/product-27858-360.webp",
+          "smallWidth": 360,
+          "width": 1280,
+          "height": 1280,
+          "originalWidth": 2000,
+          "originalHeight": 2000,
+          "alt": "Corded EAR PLUGS",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2021/08/Corded-EAR-PLUGS.jpg"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Brand",
+          "terms": []
+        },
+        {
+          "name": "Color",
+          "terms": []
+        },
+        {
+          "name": "Material",
+          "terms": [
+            "beech claer varnished, polypropylene"
+          ]
+        },
+        {
+          "name": "Weight",
+          "terms": [
+            "5 kg"
+          ]
+        },
+        {
+          "name": "Height",
+          "terms": [
+            "79.5 cm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 312,
+      "name": "Coverals",
+      "slug": "coverals",
+      "permalink": "https://www.wethergate.co.zw/product/coverals/",
+      "description": "Coverals",
+      "price": 9,
+      "regularPrice": 9,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Protective Clothing",
+          "slug": "protective-clothing"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27877-1280.webp",
+          "small": "/images/product-27877-360.webp",
+          "smallWidth": 360,
+          "width": 1156,
+          "height": 1156,
+          "originalWidth": 1156,
+          "originalHeight": 1156,
+          "alt": "Coverals",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/441920790_1007474271381821_1835229488448221478_n-4.jpg"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Color",
+          "terms": []
+        },
+        {
+          "name": "Brand",
+          "terms": []
+        },
+        {
+          "name": "Thickness",
+          "terms": [
+            "0.39\""
+          ]
+        },
+        {
+          "name": "Diameter",
+          "terms": [
+            "1.58\""
+          ]
+        },
+        {
+          "name": "Strap size",
+          "terms": [
+            "Unisex"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 270,
+      "name": "Face masks",
+      "slug": "face-masks",
+      "permalink": "https://www.wethergate.co.zw/product/face-masks/",
+      "description": "Face masks",
+      "price": 8,
+      "regularPrice": 8,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Eye & Face Protection",
+          "slug": "eye-face-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27838-1280.webp",
+          "small": "/images/product-27838-360.webp",
+          "smallWidth": 360,
+          "width": 404,
+          "height": 404,
+          "originalWidth": 404,
+          "originalHeight": 404,
+          "alt": "Face masks",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2021/08/Face-masks.jpg"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Brand",
+          "terms": []
+        },
+        {
+          "name": "Size",
+          "terms": []
+        }
+      ]
+    },
+    {
+      "id": 232,
+      "name": "Welding helmets",
+      "slug": "welding-helmets",
+      "permalink": "https://www.wethergate.co.zw/product/welding-helmets/",
+      "description": "Welding helmets",
+      "price": 8,
+      "regularPrice": 8,
+      "currency": "USD",
+      "onSale": false,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Eye & Face Protection",
+          "slug": "eye-face-protection"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-27755-1280.webp",
+          "small": "/images/product-27755-360.webp",
+          "smallWidth": 360,
+          "width": 924,
+          "height": 924,
+          "originalWidth": 924,
+          "originalHeight": 924,
+          "alt": "Welding helmets",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2024/06/447016893_1008833244579257_8152368484692897104_n.jpg"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Brand",
+          "terms": []
+        }
+      ]
+    },
+    {
+      "id": 9442,
+      "name": "3-Ply Ear-Loop Disposable Blue Face Mask",
+      "slug": "3-ply-ear-loop-disposable-blue-face-mask",
+      "permalink": "https://www.wethergate.co.zw/product/3-ply-ear-loop-disposable-blue-face-mask/",
+      "description": "",
+      "price": 14.99,
+      "regularPrice": 32.84,
+      "currency": "USD",
+      "onSale": true,
+      "inStock": true,
+      "purchasable": true,
+      "hasOptions": false,
+      "categories": [
+        {
+          "name": "Face masks",
+          "slug": "face-masks"
+        },
+        {
+          "name": "Protective covers",
+          "slug": "protective-covers"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/product-28329-1280.webp",
+          "small": "/images/product-28329-360.webp",
+          "smallWidth": 352,
+          "width": 1251,
+          "height": 1280,
+          "originalWidth": 1455,
+          "originalHeight": 1489,
+          "alt": "3-Ply Ear-Loop Disposable Blue Face Mask",
+          "original": "https://www.wethergate.co.zw/wp-content/uploads/2019/02/71py2wdSEtL._SL1489_.jpg"
+        }
+      ],
+      "attributes": []
+    }
+  ]
+}
