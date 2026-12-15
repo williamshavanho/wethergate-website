@@ -15245,7 +15245,21 @@
           "slug": "protective-clothing"
         }
       ],
-      "images": [],
+      "images": [
+        {
+          "src": "/images/recreated-recording-15-0-1280.webp",
+          "small": "/images/recreated-recording-15-0-360.webp",
+          "smallWidth": 360,
+          "width": 1280,
+          "height": 1280,
+          "originalWidth": 1280,
+          "originalHeight": 1280,
+          "alt": "Salty Soft Shell Jacket Mens 7395 Black XL — representative image for Salty Soft Shell Jacket Mens 7395 Navy XL",
+          "original": "/images/recording-15-0.webp",
+          "representative": true,
+          "caption": "Black colour shown. This listing is for navy."
+        }
+      ],
       "attributes": [],
       "source": {
         "supplier": "Halsteds",
@@ -15254,9 +15268,11 @@
         "method": "User-supplied screen recording",
         "supplierPrice": 32.81,
         "markupPercent": 40,
-        "imagePending": true,
+        "imagePending": false,
         "availability": "Unconfirmed",
-        "recording": "Screen Recording 2026-12-14 153214.mp4"
+        "recording": "Screen Recording 2026-12-14 153214.mp4",
+        "imageMethod": "Representative image reused from related catalogue listing",
+        "imageReferenceProductId": 900236
       },
       "descriptionResearch": {
         "reviewedAt": "2026-12-15",
@@ -21484,7 +21500,21 @@
           "slug": "protective-clothing"
         }
       ],
-      "images": [],
+      "images": [
+        {
+          "src": "/images/recreated-screenshot-68-0-1280.webp",
+          "small": "/images/recreated-screenshot-68-0-360.webp",
+          "smallWidth": 360,
+          "width": 1280,
+          "height": 1280,
+          "originalWidth": 1280,
+          "originalHeight": 1280,
+          "alt": "Buffalo B16/B20 Chainsaw Trousers Large — representative image for Trousers Chain Saw",
+          "original": "/images/screenshot-68-0.webp",
+          "representative": true,
+          "caption": "Related chainsaw trouser style shown. Actual product may differ."
+        }
+      ],
       "attributes": [],
       "source": {
         "supplier": "Halsteds",
@@ -21493,8 +21523,10 @@
         "method": "User-supplied screenshot",
         "supplierPrice": 11.32,
         "markupPercent": 40,
-        "imagePending": true,
-        "availability": "Unconfirmed"
+        "imagePending": false,
+        "availability": "Unconfirmed",
+        "imageMethod": "Representative image reused from related catalogue listing",
+        "imageReferenceProductId": 900338
       },
       "descriptionResearch": {
         "reviewedAt": "2026-12-15",

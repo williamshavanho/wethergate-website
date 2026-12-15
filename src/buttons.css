@@ -1,4 +1,6 @@
 /* Reference-inspired gradient and glass buttons. */
+.header-actions .icon-button{position:relative}
+.header-actions .icon-button>.count{top:2px;right:1px;z-index:1;pointer-events:none}
 .button,.button.small{display:inline-flex;align-items:center;justify-content:center;gap:16px;min-height:44px;padding:12px 25px;border-radius:8px;border:1px solid transparent;background:linear-gradient(105deg,#087d6d 0%,#087a9e 52%,#1967d2 100%);color:#fff;font-size:13px;font-weight:700;line-height:1.25;letter-spacing:0;box-shadow:0 5px 15px #082e4826;transition:transform .18s,box-shadow .18s,filter .18s}
 .button:hover{background:linear-gradient(105deg,#076f61,#076f91 52%,#135abf 100%);color:#fff;transform:translateY(-1px);box-shadow:0 7px 19px #082e4833}
 .button:active{transform:translateY(1px);box-shadow:0 2px 6px #082e4826}

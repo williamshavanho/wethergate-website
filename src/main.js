@@ -64,7 +64,7 @@ const image = (p, small = true, priority = false) => {
   const photo=p.images[0];
   if(!photo)return '<span class="image-unavailable">Photograph unavailable</span>';
   const responsive=small && photo.width>photo.smallWidth ? `srcset="${photo.small} ${photo.smallWidth}w, ${photo.src} ${photo.width}w" sizes="(max-width: 600px) 45vw, (max-width: 1024px) 30vw, 280px"` : '';
-  return `<img src="${photo[small?'small':'src']}" ${responsive} alt="${escape(p.name)}" width="${photo.width}" height="${photo.height}" ${priority?'fetchpriority="high"':'loading="lazy"'} decoding="async" />`;
+  return `<img src="${photo[small?'small':'src']}" ${responsive} alt="${escape(photo.representative?photo.alt:p.name)}" width="${photo.width}" height="${photo.height}" ${priority?'fetchpriority="high"':'loading="lazy"'} decoding="async" />${photo.representative?`<span class="representative-photo-note">${escape(photo.caption)}</span>`:''}`;
 };
 
 function header() {
@@ -354,5 +354,16 @@ if(matchMedia('(pointer: fine) and (prefers-reduced-motion: no-preference)').mat
     }
   });
 }
+document.addEventListener('change',event=>{
+  if(!event.target.matches('#filters-form input[name="category"]'))return;
+  const category=event.target.value;
+  const params=new URLSearchParams(location.search);
+  params.delete('category');
+  const savedPage=location.pathname==='/wishlist-3/';
+  if(savedPage&&category)params.set('category',category);
+  navigate(`${savedPage?'/wishlist-3/':category?categoryUrl(category):'/shop/'}${params.size?'?'+params:''}`,{scroll:false});
+  [...document.querySelectorAll('#filters-form input[name="category"]')].find(input=>input.value===category)?.focus({preventScroll:true});
+  announce('Product category updated.');
+});
 render();
 
