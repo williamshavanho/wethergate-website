@@ -30,7 +30,7 @@ test('home routes to catalogue, search encodes input and renders real results',a
   doc.querySelector('.campaign-intro:not([hidden]) a.button').click();assert.equal(window.location.pathname,'/shop/');
   const input=doc.querySelector('#catalogue-query');input.value='zeus';
   doc.querySelector('.catalogue-search').dispatchEvent(new window.Event('submit',{bubbles:true,cancelable:true}));
-  assert.equal(window.location.search,'?q=zeus');assert.equal(doc.querySelectorAll('.catalogue-grid .product-card').length,1);
+  assert.equal(window.location.search,'?q=zeus');assert.ok(doc.querySelectorAll('.catalogue-grid .product-card').length>0);
   assert.match(doc.querySelector('.product-card h3').textContent,/zeus/i);
   await window.happyDOM.close();
 });

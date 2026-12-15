@@ -6,9 +6,10 @@ const {products}=JSON.parse(await fs.readFile('src/data/products.json','utf8'));
 
 test('catalogue keeps all 82 source IDs and valid local photographs',async()=>{
   const source=JSON.parse((await fs.readFile('research/catalogue-snapshot.json','utf8')).replace(/^\uFEFF/,''));
-  assert.equal(products.length,82);
-  assert.deepEqual(products.map(p=>p.id),source.map(p=>p.id));
-  for(const p of products){assert.ok(p.images.length);await fs.access(`public${p.images[0].src}`);assert.match(p.permalink,/^https:\/\/www\.wethergate\.co\.zw\/product\//);}
+  const originals=products.filter(p=>!p.source);
+  assert.equal(originals.length,82);
+  assert.deepEqual(originals.map(p=>p.id),source.map(p=>p.id));
+  for(const p of originals){assert.ok(p.images.length);await fs.access(`public${p.images[0].src}`);assert.match(p.permalink,/^https:\/\/www\.wethergate\.co\.zw\/product\//);}
 });
 test('unknown and non-purchasable prices are enquiry-only, never free',()=>{
   const p=products.find(p=>p.id===28219);assert.equal(p.price,null);assert.equal(priceLabel(p),'Enquire for price');
@@ -32,5 +33,5 @@ test('empty searches, saved filters and corrupted storage fail safely',()=>{
 test('all 11 original categories retain their official product counts',async()=>{
   const categories=JSON.parse((await fs.readFile('research/categories-snapshot.json','utf8')).replace(/^\uFEFF/,''));
   assert.equal(categories.length,11);
-  for(const c of categories)assert.equal(filterProducts(products,{category:c.slug}).length,c.count,c.name);
+  for(const c of categories)assert.equal(filterProducts(products.filter(p=>!p.source),{category:c.slug}).length,c.count,c.name);
 });

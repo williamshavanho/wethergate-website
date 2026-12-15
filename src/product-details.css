@@ -1,0 +1,9 @@
+.product-order-controls{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:20px 0}
+.product-order-controls>label{width:100%;font-weight:600}
+.product-quantity{display:flex;border:1px solid var(--line,#ddd);min-height:48px}
+.product-quantity button{width:40px;background:transparent;border:0;cursor:pointer;font-size:20px}
+.product-quantity input{width:60px;text-align:center;border:0;border-inline:1px solid #ddd;border-radius:0}
+.product-sku,.product-categories{font-size:14px;margin:12px 0}
+.product-categories a{text-decoration:underline}
+.gallery-main:disabled{cursor:default;opacity:1}
+@media(max-width:600px){.product-order-controls>.button{flex:1}}
