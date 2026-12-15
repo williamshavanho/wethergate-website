@@ -1,0 +1,680 @@
+{
+  "method": "Built-in image generation; reference-guided recreation",
+  "createdAt": "2026-12-15",
+  "prompt": "Recreate the supplied product reference as a high-resolution square studio product photograph. Remove Halsteds retailer logos, screenshot borders and external annotations. Keep manufacturer identity, visible geometry, colours and features. Pure white background, complete item with margins, subtle shadow. Do not invent safety markings or accessories.",
+  "items": [
+    {
+      "file": "/images/screenshot-0-4.webp",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-a14480d2-97d1-40a5-88ff-c8da1d202484.png"
+    },
+    {
+      "file": "/images/screenshot-0-0.webp",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-f64c67d6-595d-4187-b73d-e84bf2d41b90.png"
+    },
+    {
+      "file": "/images/screenshot-0-1.webp",
+      "name": "Dromex Earmuff Standard 24 Decibel JMB",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-b8eb20ba-26f2-47e7-ac93-4bb4f23d77d4.png"
+    },
+    {
+      "file": "/images/screenshot-0-2.webp",
+      "name": "Dromex Earplug Corded Reusable SNR29 DR118C",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-6b0b63c7-504a-4fba-93f0-b1276505d561.png"
+    },
+    {
+      "file": "/images/screenshot-1-3.webp",
+      "name": "Dromex Spectacle Anti Scratch Clear DV026C",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-47d623c2-2b27-46ee-b716-ecf78b6349cd.png"
+    },
+    {
+      "file": "/images/screenshot-1-4.webp",
+      "name": "Dromex Spectacle Anti Scratch Clear DV1C",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-fe1dc675-f25b-418e-a31c-642183c6deed.png"
+    },
+    {
+      "file": "/images/screenshot-1-2.webp",
+      "name": "Dromex Goggles Wide Vision Clear DV-21",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-05087027-d6e0-4f5e-aa17-3e857a30dec7.png"
+    },
+    {
+      "file": "/images/screenshot-2-0.webp",
+      "name": "Dromex Spectacle Anti Scratch/Fog Clear DV12CAF",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-8fc53dbf-d23b-45da-b1fd-48f2aee4f31e.png"
+    },
+    {
+      "file": "/images/screenshot-0-3.webp",
+      "name": "Dromex Earplug Detectable Reusable SNR29/30 DR118DET/DR090",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-85ad1454-7e80-4466-83cf-08d3b21e5d46.png"
+    },
+    {
+      "file": "/images/screenshot-2-1.webp",
+      "name": "Dromex Spectacle Anti Scratch/Fog Clear DV55CAF",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-c21fe37c-9f9c-4dbe-a1e9-b7ab765d331c.png"
+    },
+    {
+      "file": "/images/screenshot-2-4.webp",
+      "name": "Dromex Spectacle Anti Scratch/Fog Grey DV55GAF",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-44dae5e6-a81d-4481-9190-d0713262c288.png"
+    },
+    {
+      "file": "/images/screenshot-2-2.webp",
+      "name": "Dromex Spectacle Anti Scratch/Fog Green DV12GN",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-d2affbdc-54e8-42e8-94f8-d83e163f803a.png"
+    },
+    {
+      "file": "/images/screenshot-1-0.webp",
+      "name": "Dromex Goggle Wide Vision Anti Mist DV-004 MAX",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-eb044947-f634-456b-ac60-cca834088d03.png"
+    },
+    {
+      "file": "/images/screenshot-3-1.webp",
+      "name": "Dromex Spectacle Sporty Mirror DV12M",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-c5c29bc5-36dd-4bca-9b2c-2e8b35f651f1.png"
+    },
+    {
+      "file": "/images/screenshot-3-0.webp",
+      "name": "Dromex Spectacle Anti Scratch/Fog Yellow DV12AAF",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-3fe0e3d1-3825-4ed3-88a7-b1f80c942caf.png"
+    },
+    {
+      "file": "/images/screenshot-2-3.webp",
+      "name": "Dromex Spectacle Anti Scratch/Fog Grey DV12G",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-07218763-0965-4f5e-87bb-6d321deb2b77.png"
+    },
+    {
+      "file": "/images/screenshot-1-1.webp",
+      "name": "Dromex Goggles Welding Flipfront DVGW5",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-f70e8e9f-484f-402c-b582-4e0bec33c5fd.png"
+    },
+    {
+      "file": "/images/screenshot-3-2.webp",
+      "name": "Dromex Spectacle Welders Green DV026 IR5",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-dd0741e3-3ebe-42b6-a4e5-ed608eb74f5f.png"
+    },
+    {
+      "file": "/images/screenshot-3-4.webp",
+      "name": "Dromex Spoggle Anti Mist Grey DV326BGAF",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-3b27d14a-88d4-451f-83bb-1d0c15e60635.png"
+    },
+    {
+      "file": "/images/screenshot-4-0.webp",
+      "name": "Tradeweld Thermamax Welding Helmet Flip Front",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-94577428-e683-49a7-9d28-33441cab65b6.png"
+    },
+    {
+      "file": "/images/screenshot-7-0.webp",
+      "name": "Gumboots Duralight White F1030 Size 12",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-77f87b36-795c-43ae-a6d8-21f44edaa2c0.png"
+    },
+    {
+      "file": "/images/screenshot-3-3.webp",
+      "name": "Dromex Spoggle Anti Mist Clear DV326BCAF",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-33bb5cbd-0294-4967-b235-259770492d78.png"
+    },
+    {
+      "file": "/images/screenshot-10-1.webp",
+      "name": "Gumboots Gripper NSTC F1200 Size 12",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-2189708b-cd20-4dc2-978d-b8e3d5900b83.png"
+    },
+    {
+      "file": "/images/screenshot-5-0.webp",
+      "name": "Bata Gumboots Job Master White 802 1061 Size 11",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-fe5e9226-6a23-4d3e-ac83-ed987b834fc8.png"
+    },
+    {
+      "file": "/images/screenshot-9-0.webp",
+      "name": "Gumboots Egoli STC F1270 Size 12",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-5579e6d2-8cc1-4678-b011-7371598ce2c4.png"
+    },
+    {
+      "file": "/images/screenshot-5-2.webp",
+      "name": "Gumboots Duralight Black F1040 Size 12",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-870c15a4-9935-4aa0-bc1d-db38952de8cc.png"
+    },
+    {
+      "file": "/images/screenshot-11-4.webp",
+      "name": "Gumboots Gripper STC F1210 Size 12",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-d2ccae66-f781-4e9a-bb7a-6e91cd8b26b7.png"
+    },
+    {
+      "file": "/images/screenshot-14-2.webp",
+      "name": "Dromex Gloves Freezer PVC Orange 30cm GFREEZER",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-0e2dd801-0bc0-4e84-a59f-1aff89bdadd8.png"
+    },
+    {
+      "file": "/images/screenshot-14-3.webp",
+      "name": "Dromex Gloves Goatskin GGOAT10A",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-034605d9-2550-4306-81d8-5963d0db358e.png"
+    },
+    {
+      "file": "/images/screenshot-14-0.webp",
+      "name": "Dromex Gloves Black Max PU Coated PU2001B/9",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-948f5078-6a4c-4146-888d-3a59786c9a3e.png"
+    },
+    {
+      "file": "/images/screenshot-15-2.webp",
+      "name": "Dromex Gloves Leather 20cm Grey WELD/6",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-e67d2ffd-3080-4560-9af1-722e30ff871e.png"
+    },
+    {
+      "file": "/images/screenshot-14-1.webp",
+      "name": "Dromex Gloves Chrome Candy 6cm Green GRIGREXEC",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-7cae7afa-d1d9-4edb-aad5-019041259bf3.png"
+    },
+    {
+      "file": "/images/screenshot-14-4.webp",
+      "name": "Dromex Gloves Goatskin GGOAT9A",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-c43f1778-05e9-4cf5-bb6c-fdc019ea192a.png"
+    },
+    {
+      "file": "/images/screenshot-15-3.webp",
+      "name": "Dromex Gloves Leather 35cm Green WELD/16GR",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-f3263659-c1f0-4597-98e2-5ecddb01aa39.png"
+    },
+    {
+      "file": "/images/screenshot-15-4.webp",
+      "name": "Dromex Gloves Leather 6cm Green WELD/2.5GR",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-f3a6eacf-80ac-45a7-88a0-ae64b0875b35.png"
+    },
+    {
+      "file": "/images/screenshot-15-0.webp",
+      "name": "Dromex Gloves Leather 20cm Apron Palm Red WELD/RED",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-312ffeec-471c-4c73-8ad5-93ffc2fe96b4.png"
+    },
+    {
+      "file": "/images/screenshot-16-0.webp",
+      "name": "Dromex Gloves Leather 6cm Grey WELD/2.5",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-76678d9d-e775-4bc4-903a-ab0ada047aa4.png"
+    },
+    {
+      "file": "/images/screenshot-15-1.webp",
+      "name": "Dromex Gloves Leather 20cm Green WELD/6GR",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-aeae3870-39ab-4e6c-af61-3b0839411e58.png"
+    },
+    {
+      "file": "/images/screenshot-16-2.webp",
+      "name": "Dromex Gloves Nylon Miizu Size 10",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-9ba6898d-8e6b-47e1-ae16-cdd4e4553027.png"
+    },
+    {
+      "file": "/images/screenshot-16-1.webp",
+      "name": "Dromex Gloves Nylon Miizu Size 09",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-adb3c903-1205-442e-906c-de930650ea6e.png"
+    },
+    {
+      "file": "/images/screenshot-17-2.webp",
+      "name": "Gloves 26cm GP SEC0149",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-bbc95aea-60ea-411d-a978-df4b3a5d09ad.png"
+    },
+    {
+      "file": "/images/screenshot-16-3.webp",
+      "name": "Dromex Gloves Rubber Household Yellow 10142YL",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-f70334c9-0a23-4f7d-b085-01fe970dd658.png"
+    },
+    {
+      "file": "/images/screenshot-17-3.webp",
+      "name": "Gloves 26cm Heavy Duty SEC0151",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-e618a336-f3d7-4bb6-b6b1-55f0e2311afc.png"
+    },
+    {
+      "file": "/images/screenshot-18-0.webp",
+      "name": "Gloves 45cm GP SEC0150",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-b5b480ee-13a6-48a3-a155-133fdcbbd1a6.png"
+    },
+    {
+      "file": "/images/screenshot-16-4.webp",
+      "name": "Dromex Gloves Winter Miizu Size 9 LFM4001W9",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-cf949183-76fa-4f54-b113-c1a109767010.png"
+    },
+    {
+      "file": "/images/screenshot-17-4.webp",
+      "name": "Gloves 35cm GP SEC0154",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-02b3231b-255e-463c-9d22-c3e4a7b5aa89.png"
+    },
+    {
+      "file": "/images/screenshot-17-0.webp",
+      "name": "Dromex Rubber Gloves Heavy Duty 40cm H2-40",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-9cb4c224-4a60-4910-8937-0b493a3e5503.png"
+    },
+    {
+      "file": "/images/screenshot-18-1.webp",
+      "name": "Good Roots Garden Glove Landscape Burgundy Size S",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-5375d029-fb6e-4eae-9029-7909dcc7f67e.png"
+    },
+    {
+      "file": "/images/screenshot-18-4.webp",
+      "name": "QSA Dust Mask FFP2 Valve 2021",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-b4b21017-6562-407b-b614-7733637f055b.png"
+    },
+    {
+      "file": "/images/screenshot-17-1.webp",
+      "name": "Dromex Rubber Gloves Heavy Duty 55cm H2-55",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-d8acddf3-ad18-4c0b-84b2-616aa53677f1.png"
+    },
+    {
+      "file": "/images/screenshot-18-2.webp",
+      "name": "Good Roots Garden Glove Landscape Forest Green Size L",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-ac9ea73e-9d99-4a48-955b-f389482eb11e.png"
+    },
+    {
+      "file": "/images/screenshot-19-0.webp",
+      "name": "Paramount Raincape RC5922 PVC Yellow Size M",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-3cc6c88a-ab15-4664-a91b-4087cac8a589.png"
+    },
+    {
+      "file": "/images/screenshot-18-3.webp",
+      "name": "QSA Dust Mask FFP1 2010 ea",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-a6d201df-a68f-445d-9dd0-d70a04a25155.png"
+    },
+    {
+      "file": "/images/screenshot-22-1.webp",
+      "name": "Paramount Rainsuit 5001 Poly/PVC Green Size XL",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-fb9f40fd-57d9-47fe-87fd-86b9ce187e32.png"
+    },
+    {
+      "file": "/images/screenshot-20-0.webp",
+      "name": "Paramount Raincoat 5002 Poly/PVC Green Size XL",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-75fcac9b-dcc8-49ca-a1aa-6ca6fbc38e0f.png"
+    },
+    {
+      "file": "/images/screenshot-23-0.webp",
+      "name": "Paramount Rainsuit Reflective 2pc 5001 Poly/PVC Yellow XL",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-d6623afb-00e7-4104-8814-bcc6305499a6.png"
+    },
+    {
+      "file": "/images/screenshot-23-3.webp",
+      "name": "Paramount Rainsuit Reflective 2pc 6145 Poly/PVC Navy Size XL",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-62476f49-3c18-4730-ba8b-8c31710745d5.png"
+    },
+    {
+      "file": "/images/screenshot-20-2.webp",
+      "name": "Paramount Raincoat 5002 Poly/PVC Navy Size XL",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-e973938d-13eb-4814-9579-1b2a4d5d1fc2.png"
+    },
+    {
+      "file": "/images/screenshot-24-2.webp",
+      "name": "Rainsuit Reflective 5001 Poly/PVC Hi-Vis Orange Size S",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-30b3cc7c-bc2b-4a96-9fa0-ed9a95205212.png"
+    },
+    {
+      "file": "/images/screenshot-21-0.webp",
+      "name": "Paramount Rainsuit 2pc 5001 Poly/PVC Navy Size XL",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-a35567cd-e934-4e77-bee5-5dd00b77eb8e.png"
+    },
+    {
+      "file": "/images/screenshot-27-2.webp",
+      "name": "Dromex Cartridge Twin Unitfit Filter A1 Per Pair",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-459d0dbc-4175-411c-97f0-c9d83b70a7d0.png"
+    },
+    {
+      "file": "/images/screenshot-26-0.webp",
+      "name": "Dromex Reflective Vest ID Pouch Lime Medium",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-ed4da39e-52c5-4695-8a6e-ca3f440e3fd8.png"
+    },
+    {
+      "file": "/images/screenshot-22-0.webp",
+      "name": "Paramount Rainsuit 2pc 5001 Poly/PVC Yellow Size L",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-78d7e6a6-d7a3-4cc5-b78d-e1a0a7b08451.png"
+    },
+    {
+      "file": "/images/screenshot-27-3.webp",
+      "name": "Dromex Cartridge Twin Unitfit Filter A2 Per Pair",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-f2cd00c4-bc9c-4f34-9e64-c5b1d1e7aa39.png"
+    },
+    {
+      "file": "/images/screenshot-27-0.webp",
+      "name": "Cartridge Drop In Acid/Organic RP357 Grey B1 Per Pair",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-d2505307-fa6c-4b80-9311-0f0c63d2fef0.png"
+    },
+    {
+      "file": "/images/screenshot-27-4.webp",
+      "name": "Dromex Cartridge Twin Unitfit Filter ABEK1 Per Pair",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-3b9e1a92-0307-4f60-9c91-74044c9deb50.png"
+    },
+    {
+      "file": "/images/screenshot-27-1.webp",
+      "name": "Cartridge Drop In Dust/Metallic RP374 White P2 Per Pair",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-42e28794-cc9c-4c6d-9852-1d5e9971e0f6.png"
+    },
+    {
+      "file": "/images/screenshot-28-2.webp",
+      "name": "Mask Dust Disposable RP100",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-151e4188-3274-4747-810f-5d6271661f7a.png"
+    },
+    {
+      "file": "/images/screenshot-28-0.webp",
+      "name": "Dromex Respirator Double Blue DH102",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-b2a4d0a2-ada0-46d5-b68a-f8f4711ea414.png"
+    },
+    {
+      "file": "/images/screenshot-29-1.webp",
+      "name": "Apron Nylon Green 69 X 107cm",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-bf2c7d37-a59e-4157-aaf5-dc69134bad75.png"
+    },
+    {
+      "file": "/images/screenshot-28-3.webp",
+      "name": "QSA Dust Mask FFP2 2020",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-8f174d6d-63f9-4105-9deb-1199bc9e5593.png"
+    },
+    {
+      "file": "/images/screenshot-28-1.webp",
+      "name": "Dromex Respirator Single Blue DH101",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-d89ba57e-3519-4a72-bcd4-c4696ecc8cce.png"
+    },
+    {
+      "file": "/images/screenshot-29-2.webp",
+      "name": "Apron Nylon White 69 X 107cm",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-61ac0cb6-af7a-45a7-b9c9-ddb53753cf84.png"
+    },
+    {
+      "file": "/images/screenshot-29-3.webp",
+      "name": "Apron Nylon Yellow 69 X 107cm",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-51b3d1c9-5ccf-4089-bd22-d009e4cabd32.png"
+    },
+    {
+      "file": "/images/screenshot-28-4.webp",
+      "name": "Respirator Drop In Single RP191/R743S/RP 9040/RS005",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-1a7d3b4b-7f0d-4837-87d0-878465f7b4c9.png"
+    },
+    {
+      "file": "/images/screenshot-29-4.webp",
+      "name": "Archer Trousers Flat Front Chino EM-157 Khaki Size 36",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-a61a5b77-bb76-4bd6-9728-afbc56bcfcf0.png"
+    },
+    {
+      "file": "/images/screenshot-29-0.webp",
+      "name": "Apron Nylon Blue 69 X 107cm",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-ff7ede37-6867-479c-85ef-13fee6004444.png"
+    },
+    {
+      "file": "/images/screenshot-33-0.webp",
+      "name": "Dustcoat 3390 Royal Blue 48/50 Size 2XL",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-a2934cfa-7353-4b39-9237-edc70c8dad35.png"
+    },
+    {
+      "file": "/images/screenshot-30-2.webp",
+      "name": "Bova Boot Chelsea Black 90006 Size 12",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-c575b01c-b6bd-4f72-a813-9932cdf54766.png"
+    },
+    {
+      "file": "/images/screenshot-33-3.webp",
+      "name": "Dustcoat 3390 White 48/50 Size 2XL",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-d084668d-4345-4990-ad77-6dd8458ba6f9.png"
+    },
+    {
+      "file": "/images/screenshot-35-1.webp",
+      "name": "Javlin Maid 3-Piece Uniform 3933/6257 Size XL",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-722064d5-34ba-4eea-9582-b22a26f2ab43.png"
+    },
+    {
+      "file": "/images/screenshot-32-0.webp",
+      "name": "Bunny Jacket Reflective Hi-Vis Orange 30/090/OR/XXL",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-9e9eb232-0423-48c1-b7d4-bd5b635b0b43.png"
+    },
+    {
+      "file": "/images/screenshot-34-3.webp",
+      "name": "Falcon Knee Cap Protector Tilers (FTPA001)",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-2f37c329-b507-42ef-8a62-864239063138.png"
+    },
+    {
+      "file": "/images/screenshot-32-1.webp",
+      "name": "Dromex Apron Leather 60 X 120cm ARC",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-b521eb38-5258-4140-a54a-0da82bdeae9e.png"
+    },
+    {
+      "file": "/images/screenshot-36-2.webp",
+      "name": "Javlin T Shirt Cotton Black Size XXL",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-f73594ee-46ef-4441-9b23-5f1017d5e16f.png"
+    },
+    {
+      "file": "/images/screenshot-38-1.webp",
+      "name": "Javlin T Shirt Cotton Orange Size XXL",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-44d5dd9c-5791-4442-ae09-ee766af26d43.png"
+    },
+    {
+      "file": "/images/screenshot-34-4.webp",
+      "name": "Jacket Shaft Sinking Size XL",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-86208712-946a-452c-bf12-37ab56307563.png"
+    },
+    {
+      "file": "/images/screenshot-37-0.webp",
+      "name": "Javlin T Shirt Cotton Blue Size M",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-17650cc6-c84c-4aa3-87b7-5d162ddba125.png"
+    },
+    {
+      "file": "/images/screenshot-39-0.webp",
+      "name": "Javlin T Shirt Cotton Red Size XXL",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-97fa0bec-4111-4a45-8a27-dfe2ccdc2996.png"
+    },
+    {
+      "file": "/images/screenshot-41-1.webp",
+      "name": "Javlin Worksuit 4641 Hi-Vis Yellow/Navy Size 50 Poly Cotton",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-6bb2a2c6-7e0d-433f-b3bd-d3ef99a2d7c9.png"
+    },
+    {
+      "file": "/images/screenshot-37-2.webp",
+      "name": "Javlin T Shirt Cotton Grey Size XXL",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-e18d00ed-ef25-49f4-ac4e-049d4157a80d.png"
+    },
+    {
+      "file": "/images/screenshot-39-1.webp",
+      "name": "Javlin T Shirt Cotton White Size M",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-21fb5663-532c-49a6-9c95-35fd0b60e0b0.png"
+    },
+    {
+      "file": "/images/screenshot-42-0.webp",
+      "name": "Overalls 3002/3852 Royal Blue Size 48 Poly",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-cbb7d0f8-a50a-447f-8c90-1cccc1352c45.png"
+    },
+    {
+      "file": "/images/screenshot-40-0.webp",
+      "name": "Javlin Worksuit 4641 Hi-Vis Orange/Navy Size 50 Poly Cotton",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-30819c8d-aae4-4bdf-992d-9b3b5781457e.png"
+    },
+    {
+      "file": "/images/screenshot-46-3.webp",
+      "name": "Paramount Worksuit 3333 Navy Blue Size 48 Poly",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-c510883a-78f9-460a-bba3-b36f650f4f9a.png"
+    },
+    {
+      "file": "/images/screenshot-42-2.webp",
+      "name": "Overalls 4362 Reflective Royal Blue Size 50 Poly",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-3daa45e2-6912-4a42-8d68-9a2234dbe883.png"
+    },
+    {
+      "file": "/images/screenshot-48-0.webp",
+      "name": "Bata Shoes Safari Traditional Size 09",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-1cc41f27-d184-413d-b0a6-567cc3a33ac3.png"
+    },
+    {
+      "file": "/images/screenshot-43-3.webp",
+      "name": "Paramount Reflect Worksuit Elasticated 4867 Royal Blue 50",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-a09356f5-7865-4247-835f-b84ec58dc1f4.png"
+    },
+    {
+      "file": "/images/screenshot-50-0.webp",
+      "name": "Bova Boot Cruiser Brown 30441 Size 11",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-e8710920-10e5-4bb2-8679-00d3a208ac09.png"
+    },
+    {
+      "file": "/images/screenshot-52-1.webp",
+      "name": "Bova Boot Maverick Black 60002/4 Size 11",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-a679ff5a-5187-44b6-8d05-1475d32edd64.png"
+    },
+    {
+      "file": "/images/screenshot-45-2.webp",
+      "name": "Paramount Worksuit 3333 Acid Resistant Size 50 Poly",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-2ccee9b2-a19b-4e5f-9342-2d487a452be7.png"
+    },
+    {
+      "file": "/images/screenshot-53-2.webp",
+      "name": "Bova Lace 125cm Art 3653 Round Pink",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-70c22ad6-bc4d-479d-b191-10529de7b021.png"
+    },
+    {
+      "file": "/images/screenshot-51-0.webp",
+      "name": "Bova Boot Cruiser Chocolate 30441 Size 11",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-368bf108-348b-4f12-8be7-a22d0ad163f7.png"
+    },
+    {
+      "file": "/images/screenshot-55-0.webp",
+      "name": "Bova Shoes Neoflex Black 90004 Size 11",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-48e85602-4a15-4113-84bd-e27962b6c14d.png"
+    },
+    {
+      "file": "/images/screenshot-53-3.webp",
+      "name": "Bova Shoes Chelsea Brown 90006 Size 12",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-163ad645-587e-42c7-bb28-32f69f07da41.png"
+    },
+    {
+      "file": "/images/screenshot-55-3.webp",
+      "name": "Bova Shoes Neogrip Black 90005 Size 10",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-6a5c8064-d5ae-4590-9c8d-8d41acb93b22.png"
+    },
+    {
+      "file": "/images/screenshot-52-0.webp",
+      "name": "Bova Boot Hiker 2.0 Black 21013 Size 08",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-e9f8c180-672f-4019-9ab0-4247277443e1.png"
+    },
+    {
+      "file": "/images/screenshot-58-4.webp",
+      "name": "Footology Smelter Sock ACC 13672/482",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-02f756ce-658d-4d39-a162-6934776580a9.png"
+    },
+    {
+      "file": "/images/screenshot-56-1.webp",
+      "name": "Bova Shoes Radical Black 60001/3 Size 12",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-dc0df2b0-dd37-493c-adbf-da403c1a7a39.png"
+    },
+    {
+      "file": "/images/screenshot-59-0.webp",
+      "name": "Lemaitre Boot Falcon Black 8027 Size 12",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-61c856af-18ef-4072-98e6-81fcfa62a7e1.png"
+    },
+    {
+      "file": "/images/screenshot-60-4.webp",
+      "name": "Lemaitre Boots Zeus Brown 8115 Size 11",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-f2881ce9-a77d-497b-8096-4fc431f7f561.png"
+    },
+    {
+      "file": "/images/screenshot-57-3.webp",
+      "name": "Footology Ankle Sock ACC 13567/475 Size 8(8-13)",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-8ca067cc-899a-434a-83b8-0414c59300e3.png"
+    },
+    {
+      "file": "/images/screenshot-59-3.webp",
+      "name": "Lemaitre Boots Maxeco Pro Black 8131 Size 11",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-3074cfca-9802-4747-9905-222e9a240a73.png"
+    },
+    {
+      "file": "/images/screenshot-62-0.webp",
+      "name": "Lemaitre Safety Shoe Ben 8003-BGY-12",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-00e0d223-bca8-44b9-96e0-32dbf15e514b.png"
+    },
+    {
+      "file": "/images/screenshot-58-0.webp",
+      "name": "Footology Footbed Elastopan pair ACC13561-BLK-11",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-8af351df-8082-495c-bd4b-bd7c4e313f8f.png"
+    },
+    {
+      "file": "/images/screenshot-60-0.webp",
+      "name": "Lemaitre Boots Zeus Black 8115 Size 12",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-922c7be4-c06f-42e7-b141-7a466e1f4e4a.png"
+    },
+    {
+      "file": "/images/screenshot-64-4.webp",
+      "name": "Lemaitre Shoes Robust 8102/8112 Black Size 12",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-a619b5a9-10e1-4b60-b2e3-e206dcfeb287.png"
+    },
+    {
+      "file": "/images/screenshot-63-0.webp",
+      "name": "Lemaitre Shoe Falcon Black 8030 Size 11",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-7b88c033-58ab-41eb-99a8-2bb97da24da3.png"
+    },
+    {
+      "file": "/images/screenshot-66-0.webp",
+      "name": "Sisi Shoes Jennifer 55005 Black Size 08",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-0eb046ca-c2ec-41b8-9957-faf70edc09e7.png"
+    },
+    {
+      "file": "/images/screenshot-68-4.webp",
+      "name": "Dromex Reflective Vest 2 Tone Zip ID Orange/Lime X Large SA2",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-9a09509a-f393-431c-be96-95c5f80eec74.png"
+    },
+    {
+      "file": "/images/screenshot-63-3.webp",
+      "name": "Lemaitre Shoes Eros Black 8010/8088 Size 11",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-5a6717ca-f820-4909-a90c-925407c561c4.png"
+    },
+    {
+      "file": "/images/screenshot-67-0.webp",
+      "name": "Sisi Shoes Venice 51002 Size 08",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-726d0399-9f7b-4ee5-9650-35e86ce25e1f.png"
+    },
+    {
+      "file": "/images/screenshot-70-0.webp",
+      "name": "Dromex Reflective Vest ID Pouch Orange X Large",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-7dae88de-f223-4844-9c36-83da86111ed2.png"
+    },
+    {
+      "file": "/images/screenshot-68-0.webp",
+      "name": "Buffalo B16/B20 Chainsaw Trousers Large",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-064cc1b0-0aa7-4a90-a0e5-357e1b031324.png"
+    },
+    {
+      "file": "/images/screenshot-76-2.webp",
+      "name": "Tape Barrier 75mm X 500M Chevron Red and White",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-d9f5e1f2-d4c3-4e45-9de8-9bff43fb8de1.png"
+    },
+    {
+      "file": "/images/screenshot-72-3.webp",
+      "name": "Mining Hose Green 25mm x 30m Roll",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-7fc91529-3994-4483-bcf7-a9bb576db62f.png"
+    },
+    {
+      "file": "/images/screenshot-68-1.webp",
+      "name": "Dromex Kidney Belt Elasticated Size XL",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-abfdcc54-7618-47b2-8c7c-f7e88565e0c6.png"
+    },
+    {
+      "file": "/images/screenshot-76-3.webp",
+      "name": "Tape Barrier Netting 1.0m x 50M Roll",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-74c19d35-46af-472c-9894-56a521436f30.png"
+    },
+    {
+      "file": "/images/screenshot-74-4.webp",
+      "name": "Reflect Worksuit 4007 Royal Blue 50",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-b54202b5-b5fc-442a-9fb5-828f5443f11a.png"
+    },
+    {
+      "file": "/images/screenshot-76-4.webp",
+      "name": "Topline Croc-Grip Anti-Slip Grit Tape 48mm x 5m Black/Yellow",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-8b94afa1-9765-4096-9d92-91e30f4a35b9.png"
+    },
+    {
+      "file": "/images/recording-15-0.webp",
+      "name": "Salty Soft Shell Jacket Mens 7395 Black XL",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-4b3e520a-0db8-469a-a438-b719542ef264.png"
+    },
+    {
+      "file": "/images/recording-15-2.webp",
+      "name": "Trousers Shaft Sinking Size XL",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-d99b25b1-c75f-47de-aaad-74c546928aa3.png"
+    },
+    {
+      "file": "/images/screenshot-77-0.webp",
+      "name": "Tork Craft Glass and Tile Drill Set 5Pce TCGD5PC",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-0304a9da-59e4-403a-a8a3-70fa407d96b8.png"
+    },
+    {
+      "file": "/images/recording-20-0.webp",
+      "name": "Worksuit 3333/3606 Royal Blue Size 50 Poly",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-1f957be1-d38d-4f04-a19f-6f1a7d9ae584.png"
+    },
+    {
+      "file": "/images/screenshot-77-2.webp",
+      "name": "Whistle Police Cp",
+      "path": "C:/Users/USER/.codex/generated_images/01a27488-d1cf-7160-9395-211404745e83/exec-d7d15860-29e8-4c12-bca9-82d01ffc2a38.png"
+    }
+  ]
+}
